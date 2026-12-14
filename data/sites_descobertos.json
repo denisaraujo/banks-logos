@@ -1,0 +1,404 @@
+{
+ "00394460": {
+  "url": "https://www.gov.br/tesouronacional/pt-br",
+  "metodo": "manual"
+ },
+ "01330387": {
+  "url": "https://www.crehnor.com.br/",
+  "metodo": "manual"
+ },
+ "01608685": {
+  "url": null,
+  "query": "ACRE . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "02282709": {
+  "url": null,
+  "query": "DO CENTRO NORTE BRASILEIRO site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "03674133": {
+  "url": null,
+  "query": "DOS EMPREGADOS EM INSTITUIÇÕES DO SISTEMA FINANCEIRO NAS REGIÕES DE SÃO PAULO E CAMPINAS (SP) - CREDISCOOP site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "03817702": {
+  "url": "https://www.volus.com.br/",
+  "metodo": "manual"
+ },
+ "04838403": {
+  "url": null,
+  "query": "AVIV site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "04849745": {
+  "url": null,
+  "query": "HBI . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "04962772": {
+  "url": "https://www.fiserv.com.br/",
+  "metodo": "manual"
+ },
+ "06255692": {
+  "url": "https://ndd.tech/",
+  "metodo": "manual"
+ },
+ "07398335": {
+  "url": null,
+  "query": "AUTHPAY site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "09210106": {
+  "url": null,
+  "query": "SOCRED . - site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "09437293": {
+  "url": "https://www.brinks.com.br/",
+  "metodo": "manual"
+ },
+ "14615234": {
+  "url": null,
+  "query": "TERPAN site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "14821124": {
+  "url": null,
+  "query": "TARGET site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "16876258": {
+  "url": null,
+  "query": "APTARE . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "17028875": {
+  "url": null,
+  "query": "MAGEN site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "18394228": {
+  "url": null,
+  "query": "CDC . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "18639407": {
+  "url": null,
+  "query": "E2E PAY site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "21995256": {
+  "url": null,
+  "query": "MAG site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "22181404": {
+  "url": null,
+  "query": "EASY PAGO site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "23862762": {
+  "url": null,
+  "query": "WILL FINANCEIRA . - site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "27126513": {
+  "url": null,
+  "query": "ATLAS BRASIL ARQ site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "27810157": {
+  "url": "https://www.ipag.com.br/",
+  "metodo": "manual"
+ },
+ "28220872": {
+  "url": null,
+  "query": "VALEPAY BRASIL site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "28683892": {
+  "url": "https://www.paymee.com.br/",
+  "metodo": "manual"
+ },
+ "29408213": {
+  "url": null,
+  "query": "WORK 8 site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "29477089": {
+  "url": null,
+  "query": "ONLY UP site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "30507541": {
+  "url": "https://www.brasilcash.com.br/",
+  "metodo": "manual"
+ },
+ "30944783": {
+  "url": "https://pagprime.com.br/",
+  "metodo": "manual"
+ },
+ "31166683": {
+  "url": null,
+  "query": "MOUNT PAY E site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "31841474": {
+  "url": null,
+  "query": "ADOPAY site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "32906701": {
+  "url": null,
+  "query": "EXPAG E site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "33207641": {
+  "url": null,
+  "query": "CARTWAVE site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "33423888": {
+  "url": null,
+  "query": "VILLELA . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "33735811": {
+  "url": null,
+  "query": "B91 site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "34678263": {
+  "url": null,
+  "query": "KREDIT site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "34747388": {
+  "url": null,
+  "query": "ISSUER . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "35810871": {
+  "url": "https://www.z1.app/",
+  "metodo": "manual"
+ },
+ "35990763": {
+  "url": null,
+  "query": "YATO PAY . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "36000836": {
+  "url": "https://extratta.com.br/",
+  "metodo": "manual"
+ },
+ "36586946": {
+  "url": null,
+  "query": "BONUSPAGO . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "37293930": {
+  "url": null,
+  "query": "BASS PAGO . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "37395399": {
+  "url": null,
+  "query": "CENTRO BRASILEIRA . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "37763847": {
+  "url": "https://www.geru.com.br/",
+  "metodo": "manual"
+ },
+ "37839059": {
+  "url": null,
+  "query": "OWEM PAY site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "38297374": {
+  "url": null,
+  "query": "NUVENDE site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "39343350": {
+  "url": "https://www.larcredi.com.br/",
+  "metodo": "manual"
+ },
+ "39715262": {
+  "url": null,
+  "query": "GIROPAY site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "39929224": {
+  "url": null,
+  "query": "MINHA KONTA site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "40557732": {
+  "url": null,
+  "query": "BNS CAPITAL PAGAMENTOS site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "40735713": {
+  "url": null,
+  "query": "JRM2 site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "40820176": {
+  "url": null,
+  "query": "PAY BROKERS . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "40910463": {
+  "url": "https://bipa.app/",
+  "metodo": "manual"
+ },
+ "42547503": {
+  "url": "https://qyon.com/",
+  "metodo": "manual"
+ },
+ "44683140": {
+  "url": null,
+  "query": "MAGNUM . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "45341994": {
+  "url": null,
+  "query": "CREDIMÓVEL . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "45860531": {
+  "url": null,
+  "query": "IDEA MAKER site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "46026562": {
+  "url": null,
+  "query": "MONETARIE . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "46505612": {
+  "url": null,
+  "query": "MONERY . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "47133056": {
+  "url": "https://transfero.com/",
+  "metodo": "manual"
+ },
+ "47873449": {
+  "url": null,
+  "query": "SER FINANCE . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "48176336": {
+  "url": "https://www.pagol.com.br/",
+  "metodo": "manual"
+ },
+ "51118615": {
+  "url": null,
+  "query": "INTEGRAÇÃO DE CRÉDITO E COBRANÇA . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "52440987": {
+  "url": null,
+  "query": "SANTS . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "52586293": {
+  "url": null,
+  "query": "Z ON . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "53841911": {
+  "url": null,
+  "query": "UNINDÚSTRIA site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "54024532": {
+  "url": null,
+  "query": "MAX site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "56198117": {
+  "url": null,
+  "query": "ZYDI . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "57030391": {
+  "url": "https://ndd.tech/",
+  "metodo": "manual"
+ },
+ "57487987": {
+  "url": "https://vivopay.vivo.com.br/",
+  "metodo": "manual"
+ },
+ "59396084": {
+  "url": null,
+  "query": "BFC . site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ },
+ "60849822": {
+  "url": "https://www.cooperalfa.com.br/",
+  "metodo": "manual"
+ },
+ "82842386": {
+  "url": null,
+  "query": "INFOPAGO site oficial",
+  "metodo": "ddg",
+  "alternativas": []
+ }
+}

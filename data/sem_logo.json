@@ -1,0 +1,1075 @@
+[
+ {
+  "ispb": "00204963",
+  "cnpj": "00204963000107",
+  "nome": "COOPERATIVA DE CREDITO RURAL SEARA - CREDISEARA",
+  "nomeReduzido": "CCR SEARA",
+  "compe": "430",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2022-02-11",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Seara",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "crediseara.coop.br"
+  ]
+ },
+ {
+  "ispb": "00394460",
+  "cnpj": "00394460040950",
+  "nome": "Secretaria do Tesouro Nacional - STN",
+  "nomeReduzido": "STN",
+  "compe": "009",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Ente Governamental",
+  "inicioOperacaoSpi": "2020-11-11",
+  "tipoInstituicao": "Governo (STN)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Stn",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": []
+ },
+ {
+  "ispb": "00997185",
+  "cnpj": "00997185000150",
+  "nome": "BANCO B3 S.A.",
+  "nomeReduzido": "BCO B3 S.A.",
+  "compe": "096",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2023-09-11",
+  "tipoInstituicao": "Banco",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "B3",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www2.bmfbovespa.com.br/bancob3/pt-br/index.html",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "01330387",
+  "cnpj": "01330387000107",
+  "nome": "COOPERATIVA DE CRÉDITO POPULAR DO BRASIL - CREHNOR",
+  "nomeReduzido": "COOPERATIVA DE CRÉDITO POPULAR DO BRASIL",
+  "compe": "350",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2022-01-07",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Cooperativa De Credito Popular Do Brasil",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "01608685",
+  "cnpj": "01608685000116",
+  "nome": "COOPERATIVA DE CRéDITO DE LIVRE ADMISSãO DO ESTADO DO ACRE LTDA.",
+  "nomeReduzido": "COOP DO ESTADO DO ACRE LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Do Estado Do Acre",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "02282709",
+  "cnpj": "02282709000152",
+  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO CENTRO NORTE BRASILEIRO",
+  "nomeReduzido": "COOP CENTRO NORTE BRASILEIRO",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Centro Norte Brasileiro",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "03973814",
+  "cnpj": "03973814000109",
+  "nome": "SERVICOOP - COOPERATIVA DE CRÉDITO DOS SERVIDORES PÚBLICOS ESTADUAIS E MUNICIPAIS DO RIO GRANDE DO SUL",
+  "nomeReduzido": "SERVICOOP",
+  "compe": "190",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-03-11",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Servicoop",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "servicoop.com.br"
+  ]
+ },
+ {
+  "ispb": "04849745",
+  "cnpj": "04849745000180",
+  "nome": "HBI SOCIEDADE DE CRÉDITO DIRETO S/A.",
+  "nomeReduzido": "HBI SCD",
+  "compe": "540",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-01-10",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Hbi",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "05938780",
+  "cnpj": "05938780000309",
+  "nome": "COOPER CARD INSTITUIÇÃO DE PAGAMENTO LTDA.",
+  "nomeReduzido": "COOPER CARD IP",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2023-11-21",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Cooper Card",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://www.coopercard.com.br",
+  "dominios": [
+   "coopercard.com.br"
+  ]
+ },
+ {
+  "ispb": "08673569",
+  "cnpj": "08673569000120",
+  "nome": "F.D'GOLD - DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+  "nomeReduzido": "F D GOLD DTVM LTDA",
+  "compe": "395",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-02-06",
+  "tipoInstituicao": "DTVM / corretora",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "F D Gold",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "dgold.com.br"
+  ]
+ },
+ {
+  "ispb": "09313766",
+  "cnpj": "09313766000109",
+  "nome": "CARUANA S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+  "nomeReduzido": "CARUANA SCFI",
+  "compe": "130",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "SCFI / financeira",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Caruana",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.caruanafinanceira.com.br",
+  "dominios": [
+   "caruanafinanceira.com.br"
+  ]
+ },
+ {
+  "ispb": "09437293",
+  "cnpj": "09437293000143",
+  "nome": "BRINKS PAY INSTITUICAO DE PAGAMENTO LTDA",
+  "nomeReduzido": "BRINKS PAY IP LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2023-01-16",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Brinks",
+  "marcaMetodo": "regra-nome",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "10209619",
+  "cnpj": "10209619000164",
+  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DA GRANDE GOIÂNIA LTDA.",
+  "nomeReduzido": "CCLA DA GRANDE GOIÂNIA LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Da Grande Goiania",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "sicoobcrediadag.com.br"
+  ]
+ },
+ {
+  "ispb": "11491029",
+  "cnpj": "11491029000130",
+  "nome": "BSN PAGAMENTOS INSTITUIÇÃO DE PAGAMENTO LTDA",
+  "nomeReduzido": "BSN",
+  "compe": "670",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-11-04",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Bsn",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://www.bsndigitalcom.br/",
+  "dominios": [
+   "ip4y.com.br"
+  ]
+ },
+ {
+  "ispb": "12481100",
+  "cnpj": "12481100000166",
+  "nome": "BIZ INSTITUIÇÃO DE PAGAMENTO S.A.",
+  "nomeReduzido": "BIZ IP LTDA.",
+  "compe": "686",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-01-16",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Biz",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://biz.com.br/",
+  "dominios": [
+   "omni.com.br"
+  ]
+ },
+ {
+  "ispb": "18394228",
+  "cnpj": "18394228000179",
+  "nome": "CDC SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "CDC SCD S.A.",
+  "compe": "470",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-01-08",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Cdc",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "18684408",
+  "cnpj": "18684408000195",
+  "nome": "AZIMUT BRASIL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA",
+  "nomeReduzido": "AZIMUT BRASIL DTVM LTDA",
+  "compe": "562",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-04-16",
+  "tipoInstituicao": "DTVM / corretora",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Azimut Brasil",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "http://www.azimutbrasil.com.br/azwealth/",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "22181404",
+  "cnpj": "22181404000161",
+  "nome": "EASY PAGO INSTITUICAO DE PAGAMENTOS LTDA",
+  "nomeReduzido": "EASY PAGO",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-03-11",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Easy Pago",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": []
+ },
+ {
+  "ispb": "22575466",
+  "cnpj": "22575466000158",
+  "nome": "SRM BANK INSTITUIÇÃO DE PAGAMENTO S/A",
+  "nomeReduzido": "SRM BANK",
+  "compe": "533",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-08-04",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Srm Bank",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.trusthub.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "23114447",
+  "cnpj": "23114447000197",
+  "nome": "FLAGSHIP INSTITUICAO DE PAGAMENTO LTDA",
+  "nomeReduzido": "FLAGSHIP IP LTDA",
+  "compe": "566",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Flagship",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://ipflagship.com.br/",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "24799033",
+  "cnpj": "24799033000101",
+  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO DO VALE DO PARANAÍBA LTDA.",
+  "nomeReduzido": "CCLA VALE DO PARANAÍBA",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Vale Do Paranaiba",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "agrorural.coop.br"
+  ]
+ },
+ {
+  "ispb": "25238191",
+  "cnpj": "25238191000155",
+  "nome": "BELLUNO INSTITUICAO DE PAGAMENTO LTDA",
+  "nomeReduzido": "BELLUNO IP LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-01-09",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Belluno",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://bellunopag.com.br/",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "27126513",
+  "cnpj": "27126513000108",
+  "nome": "ATLAS BRASIL ARQ INSTITUICAO DE PAGAMENTO LTDA",
+  "nomeReduzido": "ARQ IP LTDA",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2023-11-23",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Arq",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "27842177",
+  "cnpj": "27842177000191",
+  "nome": "BPY CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+  "nomeReduzido": "BPY CCTVM S.A.",
+  "compe": "271",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-11-18",
+  "tipoInstituicao": "DTVM / corretora",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Bpy",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.ibcorretora.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "27970567",
+  "cnpj": "27970567000147",
+  "nome": "HINOVA PAY INSTITUICAO DE PAGAMENTO S.A.",
+  "nomeReduzido": "HINOVA PAY IP S.A.",
+  "compe": "674",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-02-05",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Hinova Pay",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.hinovapay.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "28683892",
+  "cnpj": "28683892000191",
+  "nome": "PAYMEE BRASIL INSTITUIÇÃO DE PAGAMENTO S.A.",
+  "nomeReduzido": "PAYMEE BRASIL IP S.A.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2023-09-28",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Paymee Brasil",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "29759316",
+  "cnpj": "29759316000143",
+  "nome": "SERVNET INSTITUIÇÃO DE PAGAMENTO LTDA",
+  "nomeReduzido": "SERVNET IP LTDA",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2022-09-08",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Servnet",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://www.valecard.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "30944783",
+  "cnpj": "30944783000122",
+  "nome": "PAGPRIME INSTITUICAO DE PAGAMENTO LTDA",
+  "nomeReduzido": "PAGPRIME IP",
+  "compe": "557",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-02-03",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Pagprime",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "32343119",
+  "cnpj": "32343119000153",
+  "nome": "MÊNTORE INSTITUIÇÃO DE PAGAMENTO S.A.",
+  "nomeReduzido": "MÊNTORE IP S.A.",
+  "compe": "804",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-10-29",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Mentore",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://mentoresonheerealize.com.br/",
+  "dominios": [
+   "mentorebank.com.br"
+  ]
+ },
+ {
+  "ispb": "35810871",
+  "cnpj": "35810871000155",
+  "nome": "Z1 INSTITUIÇÃO DE PAGAMENTO LTDA.",
+  "nomeReduzido": "Z1 IP LTDA.",
+  "compe": "586",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-03-19",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Z1",
+  "marcaMetodo": "regra-nome",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "35990763",
+  "cnpj": "35990763000101",
+  "nome": "YATO PAY INSTITUICAO DE PAGAMENTO S.A.",
+  "nomeReduzido": "YATO PAY",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-05-06",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Yato Pay",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": []
+ },
+ {
+  "ispb": "36266751",
+  "cnpj": "36266751000100",
+  "nome": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+  "nomeReduzido": "FINVEST DTVM",
+  "compe": "512",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-03-30",
+  "tipoInstituicao": "DTVM / corretora",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Finvest",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.finvestdtvm.com.br",
+  "dominios": [
+   "finvestdtvm.com.br"
+  ]
+ },
+ {
+  "ispb": "36947229",
+  "cnpj": "36947229000185",
+  "nome": "COBUCCIO S/A - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTOS",
+  "nomeReduzido": "COBUCCIO S.A. SCFI",
+  "compe": "402",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Liquidante Especial",
+  "inicioOperacaoSpi": "2021-12-08",
+  "tipoInstituicao": "SCFI / financeira",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Cobuccio",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://agil.com.br/",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "37168145",
+  "cnpj": "37168145000106",
+  "nome": "APROMS NET INSTITUICAO DE PAGAMENTO LTDA.",
+  "nomeReduzido": "APROMS NET IP LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-05-06",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Aproms Net",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "apromsnet.com.br"
+  ]
+ },
+ {
+  "ispb": "37395399",
+  "cnpj": "37395399000167",
+  "nome": "COOPERATIVA DE CRÉDITO DE LIVRE ADMISSÃO CENTRO BRASILEIRA LTDA.",
+  "nomeReduzido": "CCLA CENTRO BRASILEIRA LTDA.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Centro Brasileira",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "38129006",
+  "cnpj": "38129006000136",
+  "nome": "NUMBRS SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "NUMBRS SCD S.A.",
+  "compe": "419",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2022-01-06",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Numbrs",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.numbrs.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "38320462",
+  "cnpj": "38320462000169",
+  "nome": "V3 INSTITUICAO DE PAGAMENTO S.A.",
+  "nomeReduzido": "V3 IP S.A.",
+  "compe": "770",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-04-16",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "V3",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.onnibank.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "39715262",
+  "cnpj": "39715262000178",
+  "nome": "GIROPAY INSTITUICAO DE PAGAMENTO S.A",
+  "nomeReduzido": "MASTERBARTER",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-11-25",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Masterbarter",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": []
+ },
+ {
+  "ispb": "40276692",
+  "cnpj": "40276692000110",
+  "nome": "PROTEGE CASH INSTITUIÇÃO DE PAGAMENTO S.A.",
+  "nomeReduzido": "PROTEGE CASH",
+  "compe": "563",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-02-10",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Protege",
+  "marcaMetodo": "regra-nome",
+  "site": "www.paycashprotege.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "40557732",
+  "cnpj": "40557732000100",
+  "nome": "BNS CAPITAL PAGAMENTOS LTDA",
+  "nomeReduzido": "BNS CAPITAL PAGAMENTOS LTDA",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-03-05",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Bns Capital Pagamentos",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": []
+ },
+ {
+  "ispb": "41538335",
+  "cnpj": "41538335000145",
+  "nome": "CLARA INSTITUICAO DE PAGAMENTO LTDA.",
+  "nomeReduzido": "CLARA IP",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-07-22",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Clara",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://www.clara.com/pt-br/",
+  "dominios": [
+   "clara.com.br"
+  ]
+ },
+ {
+  "ispb": "42259084",
+  "cnpj": "42259084000122",
+  "nome": "ARTTA SOCIEDADE DE CRÉDITO DIRETO S.A",
+  "nomeReduzido": "ARTTA SCD",
+  "compe": "482",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-12-11",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Artta",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "https://artta.com.br/",
+  "dominios": [
+   "sbcash.com.br"
+  ]
+ },
+ {
+  "ispb": "44292580",
+  "cnpj": "44292580000103",
+  "nome": "HR DIGITAL - SOCIEDADE DE CRÉDITO DIRETO S/A",
+  "nomeReduzido": "HR DIGITAL SCD",
+  "compe": "523",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-12-05",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Hr Digital",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "http:\\\\www.hrdigitalscd.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "46026562",
+  "cnpj": "46026562000105",
+  "nome": "MONETARIE SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "MONETARIE SCD",
+  "compe": "526",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-01-10",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Monetarie",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "46505612",
+  "cnpj": "46505612000137",
+  "nome": "MONERY INSTITUICAO DE PAGAMENTO S.A.",
+  "nomeReduzido": "MONERY IP S.A.",
+  "compe": "682",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-09-21",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Monery",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "51118615",
+  "cnpj": "51118615000158",
+  "nome": "INTEGRAÇÃO DE CRÉDITO E COBRANÇA SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "INTEGRAÇÃO DE CRÉDITO E COBRANÇA SCD",
+  "compe": "701",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-04-10",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Integracao De Credito E Cobranca",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "51212088",
+  "cnpj": "51212088000146",
+  "nome": "G5 SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "G5 SCD SA",
+  "compe": "589",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-12-09",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "G5",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "g5pay.com.br"
+  ]
+ },
+ {
+  "ispb": "52440987",
+  "cnpj": "52440987000169",
+  "nome": "SANTS SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "SANTS SCD S.A.",
+  "compe": "614",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2024-11-05",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Sants",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "53842122",
+  "cnpj": "53842122000191",
+  "nome": "URBANO S.A. - SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+  "nomeReduzido": "URBANO S.A. SCFI",
+  "compe": "761",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-06-02",
+  "tipoInstituicao": "SCFI / financeira",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Urbano",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.urbanofinanceira.com",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "54024532",
+  "cnpj": "54024532000198",
+  "nome": "MAX INSTITUIÇÃO DE PAGAMENTO LTDA",
+  "nomeReduzido": "MAX IP",
+  "compe": "790",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-12-16",
+  "tipoInstituicao": "Instituição de pagamento (IP)",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Max",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "56198117",
+  "cnpj": "56198117000186",
+  "nome": "ZYDI SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "ZYDI",
+  "compe": "692",
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-04-07",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Zydi",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "57487987",
+  "cnpj": "57487987000138",
+  "nome": "VIVO PAY SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "VIVO PAY SCD S.A.",
+  "compe": null,
+  "tipoParticipacaoSpi": "Indireta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-08-14",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Vivo Pay",
+  "marcaMetodo": "regra-nome",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "59118133",
+  "cnpj": "59118133000100",
+  "nome": "BANCO LUSO BRASILEIRO S.A.",
+  "nomeReduzido": "BCO LUSO BRASILEIRO S.A.",
+  "compe": "600",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2021-12-17",
+  "tipoInstituicao": "Banco",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Luso Brasileiro",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.lusobrasileiro.com.br",
+  "dominios": [
+   "lusobank.com.br"
+  ]
+ },
+ {
+  "ispb": "59396084",
+  "cnpj": "59396084000177",
+  "nome": "BFC SOCIEDADE DE CRÉDITO DIRETO S.A.",
+  "nomeReduzido": "BFC SCD S.A.",
+  "compe": "699",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-12-17",
+  "tipoInstituicao": "SCD",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Bfc",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "62448932",
+  "cnpj": "62448932000159",
+  "nome": "MULTIPLIKE FINANCEIRA S.A. SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO",
+  "nomeReduzido": "MULTIPLIKE FINANCEIRA S.A. SCFI",
+  "compe": "791",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2026-07-03",
+  "tipoInstituicao": "SCFI / financeira",
+  "sistemaCooperativo": null,
+  "filiacao": null,
+  "marca": "Multiplike Financeira",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": "www.multiplike.com.br",
+  "dominios": [
+   ""
+  ]
+ },
+ {
+  "ispb": "81723108",
+  "cnpj": "81723108000104",
+  "nome": "CREDICOAMO CREDITO RURAL COOPERATIVA",
+  "nomeReduzido": "CREDICOAMO",
+  "compe": "010",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2020-11-03",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Credicoamo",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "credicoamo.com.br"
+  ]
+ },
+ {
+  "ispb": "82096447",
+  "cnpj": "82096447000170",
+  "nome": "CREDI&GENTE - COOPERATIVA DE CRÉDITO E INVESTIMENTOS",
+  "nomeReduzido": "COOP CREDI&GENTE",
+  "compe": "440",
+  "tipoParticipacaoSpi": "Direta",
+  "modalidadePix": "Provedor de Conta Transacional",
+  "inicioOperacaoSpi": "2025-09-18",
+  "tipoInstituicao": "Cooperativa de crédito singular",
+  "sistemaCooperativo": null,
+  "filiacao": "",
+  "marca": "Credi&Gente",
+  "marcaMetodo": "nome-próprio (marca independente)",
+  "site": null,
+  "dominios": [
+   "credigente.com.br"
+  ]
+ }
+]
