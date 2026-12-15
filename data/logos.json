@@ -81,7 +81,7 @@
   "png": null,
   "fonte": {
    "tipo": "manual",
-   "uri": "data/manual/00360305-caixa.svg",
+   "uri": "data/manual/00360305.svg",
    "sha256": "f0e79d79cb102516ed93ffd318f9989198c308498cea42bd6fdcec8d8478532a",
    "nota": "Fornecido pela Caixa (light icon.svg), substitui o logo do Open Finance"
   }

@@ -32,7 +32,7 @@
   "nota": "Tgentil/Bancos-em-SVG"
  },
  "00360305": {
-  "file": "data/manual/00360305-caixa.svg",
+  "file": "data/manual/00360305.svg",
   "nota": "Fornecido pela Caixa (light icon.svg), substitui o logo do Open Finance",
   "forcar": true
  }
