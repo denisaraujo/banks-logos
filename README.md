@@ -302,9 +302,26 @@ data/sites_*.json           sites localizados para quem não tinha
 data/bcb/                   bases brutas do BCB e do Open Finance (14/12/2026)
 candidatos/                 miniaturas alternativas, só para a página de conferência
 index.html                  página de conferência (128x128)
-scripts/                    pipeline de geração
+scripts/                    pipeline de geração (tabela abaixo)
 docs/design.md              decisões de projeto
 ```
+
+### Scripts
+
+| Script | O que faz | Lê | Grava | No pipeline? |
+|---|---|---|---|---|
+| `01_build_participants.py` | Junta a lista SPI, a lista STR (COMPE), as bases Olinda e o Open Finance num registro por ISPB; classifica tipo, sistema cooperativo e marca. | `data/bcb/*` | `data/participantes.json` | sim, 1º |
+| `03_scrape_sites.py` | Baixa o HTML estático do site de cada participante sem logo e extrai candidatos (`<img>`, `<svg>`, ícones, `og:image`). | `participantes.json`, `sites_*.json` | `data/candidatos_sites.json`, cache local | sim, 2º |
+| `04_discover_sites.py` | Tentativa de descobrir o site de quem não tinha via busca web. **Não é usado**: o buscador bloqueou as consultas; os sites foram localizados à mão em `data/sites_manuais*.json`. | `participantes.json` | `data/sites_descobertos.json` | não |
+| `05_playwright_logos.py` | Abre os mesmos sites num Chromium (páginas que montam o logo via JavaScript), captura imagens e SVGs do cabeçalho e screenshots dos elementos. | `participantes.json`, `sites_*.json` | `data/candidatos_sites.json` (entradas `pw-*`) | sim, 3º |
+| `07_validate_candidates.py` | Renderiza cada candidato e classifica: ok, quebrado, vazio, branco (logo branco sobre transparente), minúsculo. | `candidatos_sites.json` | `data/candidatos_validacao.json` | sim, 4º |
+| `02_collect_logos.py` | Escolhe o logo final de cada ISPB na ordem de prioridade (manual forçado, Open Finance, rzmt, manual, herança de marca, site) e grava os arquivos. | tudo acima, `manual_logos.json`, `brand_anchors.json`, `site_overrides.json`, clones rzmt/Tgentil | `logos/svg/`, `logos/png/`, `data/logos.json`, `data/sem_logo.json` | sim, 5º |
+| `08_sanitize_svg.py` | Sanitiza todos os SVGs por allowlist (seção 3.1); rejeita o que tiver item proibido e sai com erro. | `logos/svg/` | `logos/svg/` (in loco), `data/svg_sanitizacao.json`, `data/rejeitados/`, `logos.json` (`sanitizado`, `sha256Arquivo`) | sim, 6º |
+| `09_rasterize.py` | Renderiza cada logo no Chromium e gera os PNGs quadrados em 512, 256 e 128 px. | `logos/svg/`, `logos/png/` | `logos/png-512/`, `png-256/`, `png-128/`, `logos.json` (`raster`) | sim, 7º |
+| `06_build_index.py` | Gera a página de conferência e copia as miniaturas dos candidatos alternativos. | `participantes.json`, `logos.json`, `candidatos_sites.json` | `index.html`, `candidatos/` | sim, 8º |
+| `test_sanitize.py` | Testa o sanitizador com SVGs maliciosos e benignos. | — | — | opcional |
+
+A numeração dos scripts reflete a ordem em que foram escritos, não a de execução; siga a coluna "No pipeline?".
 
 ---
 
