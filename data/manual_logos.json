@@ -30,5 +30,10 @@
  "32192325": {
   "file": "/tmp/claude-0/s/631731976289/scratchpad/clones/Bancos-em-SVG/UzziPay/logo-uzzipay-branco-verde.svg",
   "nota": "Tgentil/Bancos-em-SVG"
+ },
+ "00360305": {
+  "file": "data/manual/00360305-caixa.svg",
+  "nota": "Fornecido pela Caixa (light icon.svg), substitui o logo do Open Finance",
+  "forcar": true
  }
 }

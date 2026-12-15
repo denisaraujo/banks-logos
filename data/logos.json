@@ -80,9 +80,10 @@
   "svg": "logos/svg/00360305.svg",
   "png": null,
   "fonte": {
-   "tipo": "openfinance",
-   "uri": "https://consentimento.openbanking.caixa.gov.br/assets/images/logomarca_caixa.svg",
-   "sha256": "3073827b49f87a32f69c93d8008583a1af2f2498b873eabd9f9d64d130c70dfd"
+   "tipo": "manual",
+   "uri": "data/manual/00360305-caixa.svg",
+   "sha256": "f0e79d79cb102516ed93ffd318f9989198c308498cea42bd6fdcec8d8478532a",
+   "nota": "Fornecido pela Caixa (light icon.svg), substitui o logo do Open Finance"
   }
  },
  "00416968": {

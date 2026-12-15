@@ -62,6 +62,18 @@ def fetch(url):
     key.write_bytes(r.stdout)
     return r.stdout
 
+def aplicar_manual(ispb, m, logos, fetch, write_logo):
+    src = m["file"]
+    if not src.startswith("http") and not src.startswith("/"): src = str(ROOT / src)
+    b = fetch(src) if src.startswith("http") else Path(src).read_bytes()
+    if not b: print("manual falhou", ispb, src); return False
+    kind = "svg" if is_svg(b) else "png" if is_png(b) else None
+    if not kind: print("manual formato desconhecido", ispb, src); return False
+    write_logo(ispb, b, kind)
+    logos[ispb] = {"svg": f"logos/svg/{ispb}.svg" if kind == "svg" else None, "png": f"logos/png/{ispb}.png" if kind == "png" else None,
+                   "fonte": {"tipo": "manual", "uri": m["file"], "sha256": sha(b), "nota": m.get("nota")}}
+    return True
+
 def write_logo(ispb, data, kind):
     (SVG_DIR if kind == "svg" else PNG_DIR).joinpath(f"{ispb}.{kind}").write_bytes(data)
 
@@ -73,6 +85,11 @@ def main():
         for f in d.glob("*"): f.unlink()
     logos = {}
 
+    # 0. manuais forçados (ex.: logo oficial fornecido pela própria instituição)
+    for ispb, m in manual.items():
+        if m.get("forcar") and ispb in by_ispb: aplicar_manual(ispb, m, logos, fetch, write_logo)
+    print("manual forçado:", len(logos))
+
     # 1. Open Finance
     of = json.load(open(BCB / "openfinance-participants-20261214.json"))
     of_uris = defaultdict(list)
@@ -83,6 +100,7 @@ def main():
             if u and u not in of_uris[rid]:
                 of_uris[rid].append(u)
     for ispb in by_ispb:
+        if ispb in logos: continue
         for u in of_uris.get(ispb, []):
             b = fetch(u)
             if b and is_svg(b):
@@ -116,19 +134,11 @@ def main():
         n += 1
     print("rzmt próprios:", n)
 
-    # 3. manual
+    # 3. manual (entradas com "forcar": true já foram aplicadas antes do Open Finance)
     n = 0
     for ispb, m in manual.items():
         if ispb not in by_ispb or ispb in logos: continue
-        src = m["file"]
-        b = fetch(src) if src.startswith("http") else Path(src).read_bytes()
-        if not b: print("manual falhou", ispb, src); continue
-        kind = "svg" if is_svg(b) else "png" if is_png(b) else None
-        if not kind: print("manual formato desconhecido", ispb, src); continue
-        write_logo(ispb, b, kind)
-        logos[ispb] = {"svg": f"logos/svg/{ispb}.svg" if kind == "svg" else None, "png": f"logos/png/{ispb}.png" if kind == "png" else None,
-                       "fonte": {"tipo": "manual", "uri": src, "sha256": sha(b), "nota": m.get("nota")}}
-        n += 1
+        if aplicar_manual(ispb, m, logos, fetch, write_logo): n += 1
     print("manual:", n)
 
     # 4. herança de marca
