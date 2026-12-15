@@ -61,6 +61,7 @@ Abra `index.html` no navegador. É uma grade com os 839 participantes em 128x128
 - filtro por **fonte** do logo (Open Finance, rzmt, manual, herança de marca, site oficial, sem logo);
 - filtro por tipo de instituição e por participação direta/indireta no SPI;
 - opção **fundo escuro**, para logos brancos sobre transparente;
+- opção **máscara redonda**, que recorta cada logo em círculo, como o app vai exibir (seção 3.2);
 - para os logos vindos de sites oficiais, as miniaturas dos **candidatos alternativos** encontrados na mesma
   página (pasta `candidatos/`), para você escolher outro se o automático errou.
 
@@ -75,6 +76,8 @@ arquivos locais, sirva a pasta com qualquer servidor estático (`python3 -m http
 |---|---|
 | `data/participantes.json` | Um registro por ISPB (839): nome, nome reduzido, CNPJ, COMPE (quando existe), tipo de participação no SPI (direta/indireta), modalidade Pix, data de início, tipo de instituição, sistema cooperativo, filiação (central), marca, site e domínios verificados no BCB. |
 | `data/logos.json` | Para cada ISPB com logo (782): caminho do arquivo e **proveniência**: `fonte.tipo`, URI de origem, SHA-256 e, no caso de herança de marca, o ISPB de onde o logo foi copiado (`herdadoDe`). Logos de site trazem `revisar: true`. SVGs trazem `sanitizado: true` e `sha256Arquivo`; todos trazem `raster` com os caminhos dos PNGs em 512/256/128. |
+| `data/fundo_estendido.json` | Quais logos tiveram o fundo estendido ao quadrado (seção 3.2), com a cor, e o motivo da decisão para cada um dos 782. |
+| `data/fundo_overrides.json` | Decisões manuais da seção 3.2: `"<ispb>": "#rrggbb"` força a cor; `null` impede a extensão. |
 | `data/svg_sanitizacao.json` | Relatório do sanitizador (seção 3.1): por SVG, o que foi removido, tamanho antes/depois e SHA-256. |
 | `data/sem_logo.json` | Os 57 participantes ainda sem logo, com os mesmos campos de `participantes.json`. |
 | `data/manual_logos.json` | Escolhas manuais: ISPB → arquivo (ou URL) e nota. Entradas com `"forcar": true` passam na frente de todas as outras fontes (é o caso do logo oficial da Caixa, em `data/manual/00360305.svg`). |
@@ -204,6 +207,32 @@ de escala arbitrária.
 
 ---
 
+### 3.2 Logos retangulares: fundo estendido ao quadrado
+
+Muitos logos são um retângulo largo de cor sólida (fundo preto, azul, verde, branco) com a marca dentro. Encaixado
+num quadrado ou numa máscara redonda, esse retângulo fica centralizado com duas faixas vazias, acima e abaixo.
+O `scripts/10_square_background.py` resolve isso **estendendo a cor do retângulo ao quadrado inteiro**:
+
+- renderiza cada logo em 512x512 e mede a caixa do conteúdo;
+- considera candidato quem não é quadrado (proporção fora de 0,87 a 1,15), tem a caixa preenchida (≥ 90% opaca)
+  e tem as duas bordas que serão estendidas (topo e base, para logos largos; esquerda e direita, para altos)
+  opacas e de uma única cor (cantos arredondados são tolerados);
+- SVG: envolve o original num novo `<svg>` quadrado com um `<rect>` da cor e o original centralizado. O desenho
+  original não é tocado;
+- PNG: nova imagem quadrada preenchida com a cor, com o original centralizado;
+- grava `fundoEstendido: "#rrggbb"` na entrada do ISPB em `data/logos.json`.
+
+A regra automática é conservadora: quando o texto encosta na borda ou a cor varia um pouco, ela recusa. Para esses
+casos existe `data/fundo_overrides.json`, onde a cor é informada à mão (`null` proíbe a extensão, útil para logos
+com gradiente ou duas cores de fundo, como Poupex, Villela e Alfa). Hoje são **98 logos com fundo estendido**
+(59 pela regra, 39 por override). O relatório completo, com o motivo da decisão para cada um dos 782, fica em
+`data/fundo_estendido.json`. Confira o efeito com a opção **máscara redonda** do `index.html`.
+
+Logos que são uma marca solta sobre fundo transparente (a maioria) não são alterados: não há cor a estender.
+Para eles o app deve desenhar o próprio fundo (branco ou a cor que quiser) sob a máscara.
+
+---
+
 ## 4. A lista de participantes
 
 Fonte: Banco Central do Brasil, **Relação de participantes do SPI** (Sistema de Pagamentos Instantâneos).
@@ -261,6 +290,7 @@ python3 -I scripts/03_scrape_sites.py         # candidatos por HTML estático
 python3    scripts/05_playwright_logos.py     # candidatos por navegador (precisa de playwright + chromium)
 python3    scripts/07_validate_candidates.py  # valida os candidatos renderizando-os
 python3 -I scripts/02_collect_logos.py        # escolhe e grava logos/ e data/logos.json
+python3    scripts/10_square_background.py    # estende o fundo dos logos retangulares ao quadrado (playwright + chromium)
 python3 -I scripts/08_sanitize_svg.py         # sanitiza logos/svg/ in loco; sai com erro se algum for rejeitado
 python3    scripts/09_rasterize.py            # PNGs em logos/png-512, png-256 e png-128 (playwright + chromium)
 python3 -I scripts/06_build_index.py          # index.html e candidatos/
@@ -268,7 +298,8 @@ python3 -I scripts/test_sanitize.py           # (opcional) testes do sanitizador
 ```
 
 O passo 08 é obrigatório antes de publicar: um arquivo rejeitado vai para `data/rejeitados/` e o script termina
-com código 1. O passo 02 regrava os SVGs a partir das fontes originais (não sanitizadas), por isso 08 vem depois.
+com código 1. O passo 02 regrava os SVGs a partir das fontes originais (não sanitizadas), por isso 10 e 08 vêm
+depois dele, e 08 por último entre os que alteram SVG.
 
 Os scripts 01 e 02 apontam para os nomes de arquivo com a data `20261214`; troque a data neles ao atualizar.
 Os scripts 02, 03, 05 e 07 usam um cache local (constante `CACHE`) e os clones de `rzmt/logos-bancos-br` e
@@ -292,6 +323,8 @@ logos/png-512/<ispb>.png    782 logos rasterizados 512x512
 data/participantes.json     os 839 participantes
 data/logos.json             índice ISPB → arquivo + proveniência + sha256 + caminhos dos PNGs
 data/svg_sanitizacao.json   relatório da sanitização, por arquivo
+data/fundo_estendido.json   logos com fundo estendido ao quadrado e motivos
+data/fundo_overrides.json   decisões manuais do fundo estendido
 data/sem_logo.json          os 57 sem logo
 data/manual/<ispb>.svg      logos fornecidos pela instituição
 data/manual_logos.json      escolhas manuais
@@ -316,9 +349,10 @@ docs/design.md              decisões de projeto
 | `05_playwright_logos.py` | Abre os mesmos sites num Chromium (páginas que montam o logo via JavaScript), captura imagens e SVGs do cabeçalho e screenshots dos elementos. | `participantes.json`, `sites_*.json` | `data/candidatos_sites.json` (entradas `pw-*`) | sim, 3º |
 | `07_validate_candidates.py` | Renderiza cada candidato e classifica: ok, quebrado, vazio, branco (logo branco sobre transparente), minúsculo. | `candidatos_sites.json` | `data/candidatos_validacao.json` | sim, 4º |
 | `02_collect_logos.py` | Escolhe o logo final de cada ISPB na ordem de prioridade (manual forçado, Open Finance, rzmt, manual, herança de marca, site) e grava os arquivos. | tudo acima, `manual_logos.json`, `brand_anchors.json`, `site_overrides.json`, clones rzmt/Tgentil | `logos/svg/`, `logos/png/`, `data/logos.json`, `data/sem_logo.json` | sim, 5º |
-| `08_sanitize_svg.py` | Sanitiza todos os SVGs por allowlist (seção 3.1); rejeita o que tiver item proibido e sai com erro. | `logos/svg/` | `logos/svg/` (in loco), `data/svg_sanitizacao.json`, `data/rejeitados/`, `logos.json` (`sanitizado`, `sha256Arquivo`) | sim, 6º |
-| `09_rasterize.py` | Renderiza cada logo no Chromium e gera os PNGs quadrados em 512, 256 e 128 px. | `logos/svg/`, `logos/png/` | `logos/png-512/`, `png-256/`, `png-128/`, `logos.json` (`raster`) | sim, 7º |
-| `06_build_index.py` | Gera a página de conferência e copia as miniaturas dos candidatos alternativos. | `participantes.json`, `logos.json`, `candidatos_sites.json` | `index.html`, `candidatos/` | sim, 8º |
+| `10_square_background.py` | Detecta logos retangulares de fundo sólido e estende a cor ao quadrado (seção 3.2). | `logos/svg/`, `logos/png/`, `fundo_overrides.json` | `logos/svg/` e `logos/png/` (in loco), `data/fundo_estendido.json`, `logos.json` (`fundoEstendido`) | sim, 6º |
+| `08_sanitize_svg.py` | Sanitiza todos os SVGs por allowlist (seção 3.1); rejeita o que tiver item proibido e sai com erro. | `logos/svg/` | `logos/svg/` (in loco), `data/svg_sanitizacao.json`, `data/rejeitados/`, `logos.json` (`sanitizado`, `sha256Arquivo`) | sim, 7º |
+| `09_rasterize.py` | Renderiza cada logo no Chromium e gera os PNGs quadrados em 512, 256 e 128 px. | `logos/svg/`, `logos/png/` | `logos/png-512/`, `png-256/`, `png-128/`, `logos.json` (`raster`) | sim, 8º |
+| `06_build_index.py` | Gera a página de conferência e copia as miniaturas dos candidatos alternativos. | `participantes.json`, `logos.json`, `candidatos_sites.json` | `index.html`, `candidatos/` | sim, 9º |
 | `test_sanitize.py` | Testa o sanitizador com SVGs maliciosos e benignos. | — | — | opcional |
 
 A numeração dos scripts reflete a ordem em que foram escritos, não a de execução; siga a coluna "No pipeline?".
@@ -329,6 +363,7 @@ A numeração dos scripts reflete a ordem em que foram escritos, não a de execu
 
 Os logos são marcas registradas de seus respectivos titulares e estão aqui unicamente para identificação das
 instituições participantes do Pix. A origem de cada arquivo está registrada em `data/logos.json`. Os logos não
-foram alterados visualmente: a sanitização remove apenas metadados, comentários e atributos de editor (seção 3.1),
-e quando o original era PNG ele foi mantido como PNG, sem vetorização. Os PNGs de `png-128/256/512` são
+foram alterados visualmente, com uma exceção declarada: nos 98 logos retangulares da seção 3.2 a cor de fundo foi
+estendida ao quadrado, sem tocar no desenho. A sanitização remove apenas metadados, comentários e atributos de
+editor (seção 3.1), e quando o original era PNG ele foi mantido como PNG, sem vetorização. Os PNGs de `png-128/256/512` são
 renderizações fiéis dos arquivos originais.

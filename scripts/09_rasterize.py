@@ -17,26 +17,31 @@ def fit(im, size):
     canvas = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     canvas.paste(im, ((size - im.width) // 2, (size - im.height) // 2), im); return canvas
 
+async def render_svgs(paths, size=512):
+    """Renderiza cada SVG (dict chave -> caminho) no Chromium num quadrado size x size com fundo transparente."""
+    out = {}
+    async with async_playwright() as pw:
+        browser = await pw.chromium.launch(executable_path=CHROMIUM, args=["--no-sandbox"])
+        page = await browser.new_page(viewport={"width": size + 100, "height": size + 100}, device_scale_factor=1)
+        await page.set_content(f'<html><body style="margin:0;background:transparent"><img id="i" style="width:{size}px;height:{size}px;object-fit:contain;display:block"></body></html>')
+        for n, (key, path) in enumerate(sorted(paths.items())):
+            b64 = base64.b64encode(Path(path).read_bytes()).decode()
+            await page.evaluate("src => new Promise(r => { const i = document.getElementById('i'); i.onload = () => r(true); i.onerror = () => r(false); i.src = src; })",
+                                "data:image/svg+xml;base64," + b64)
+            shot = await page.locator("#i").screenshot(omit_background=True)
+            out[key] = Image.open(io.BytesIO(shot)).convert("RGBA")
+            if n % 100 == 0: print("svg", n, "/", len(paths)); sys.stdout.flush()
+        await browser.close()
+    return out
+
 async def main():
     logos = json.load(open(DATA / "logos.json"))
     for s in SIZES:
         d = ROOT / "logos" / f"png-{s}"; d.mkdir(parents=True, exist_ok=True)
         for f in d.glob("*.png"): f.unlink()
-    svgs = {i: l["svg"] for i, l in logos.items() if l.get("svg")}
+    svgs = {i: ROOT / l["svg"] for i, l in logos.items() if l.get("svg")}
     pngs = {i: l["png"] for i, l in logos.items() if l.get("png")}
-    out512 = {}
-    async with async_playwright() as pw:
-        browser = await pw.chromium.launch(executable_path=CHROMIUM, args=["--no-sandbox"])
-        page = await browser.new_page(viewport={"width": 600, "height": 600}, device_scale_factor=1)
-        await page.set_content('<html><body style="margin:0;background:transparent"><img id="i" style="width:512px;height:512px;object-fit:contain;display:block"></body></html>')
-        for n, (ispb, rel) in enumerate(sorted(svgs.items())):
-            b64 = base64.b64encode((ROOT / rel).read_bytes()).decode()
-            await page.evaluate("src => new Promise(r => { const i = document.getElementById('i'); i.onload = () => r(true); i.onerror = () => r(false); i.src = src; })",
-                                "data:image/svg+xml;base64," + b64)
-            shot = await page.locator("#i").screenshot(omit_background=True)
-            out512[ispb] = Image.open(io.BytesIO(shot)).convert("RGBA")
-            if n % 100 == 0: print("svg", n, "/", len(svgs)); sys.stdout.flush()
-        await browser.close()
+    out512 = await render_svgs(svgs, 512)
     ampliados = {}
     for ispb, rel in pngs.items():
         orig = Image.open(ROOT / rel); out512[ispb] = fit(orig, 512)

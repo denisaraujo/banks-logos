@@ -37,6 +37,7 @@ main{{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap
  repeating-conic-gradient(#f3f4f6 0 25%,#fff 0 50%) 0 0/16px 16px;border:1px dashed var(--line);border-radius:8px;overflow:hidden}}
 .logo img{{max-width:120px;max-height:120px;width:auto;height:auto}}
 .logo.dark{{background:#111827}}
+.logo.round{{border-radius:50%;border-style:solid}} .logo.round img{{max-width:128px;max-height:128px}}
 .ph{{width:128px;height:128px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#fff;background:#9ca3af;border-radius:8px}}
 .nm{{font-weight:600;text-align:center;font-size:12.5px;line-height:1.25;max-height:3.8em;overflow:hidden}}
 .ispb{{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--mute)}}
@@ -54,6 +55,7 @@ a{{color:#2563eb;text-decoration:none}}a:hover{{text-decoration:underline}}
 <select id="tipo"><option value="">todos os tipos</option></select>
 <select id="part"><option value="">direta + indireta</option><option value="Direta">só participantes diretos</option><option value="Indireta">só indiretos</option></select>
 <label class="toggle"><input type="checkbox" id="dark"> fundo escuro</label>
+<label class="toggle"><input type="checkbox" id="round"> máscara redonda</label>
 </header>
 <main id="grid"></main>
 <script>
@@ -63,12 +65,12 @@ for(const t of tipos){{const o=document.createElement('option');o.value=t;o.text
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]));
 function initials(n){{return n.replace(/[^A-Za-zÀ-ú0-9 ]/g,' ').split(/\\s+/).filter(w=>w.length>1&&!/^(de|do|da|dos|das|e|s|a|sa|ltda|ip|scd|bco|coop|cc|ccla)$/i.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('')||n.slice(0,2);}}
 function render(){{
- const q=document.getElementById('q').value.trim().toLowerCase(),f=document.getElementById('fonte').value,t=selT.value,pt=document.getElementById('part').value,dark=document.getElementById('dark').checked;
+ const q=document.getElementById('q').value.trim().toLowerCase(),f=document.getElementById('fonte').value,t=selT.value,pt=document.getElementById('part').value,dark=document.getElementById('dark').checked,round=document.getElementById('round').checked;
  const rows=DATA.filter(r=>(!q||(r.nome+' '+r.nomeCompleto+' '+r.ispb+' '+(r.compe||'')+' '+r.marca).toLowerCase().includes(q))&&(!f||r.grupo===f)&&(!t||r.tipo===t)&&(!pt||r.participacao===pt));
  document.getElementById('shown').textContent=rows.length+' exibidos';
  document.getElementById('grid').innerHTML=rows.map(r=>{{
   const src=r.svg||r.png;
-  const img=src?`<div class="logo ${{dark?'dark':''}}"><img loading="lazy" src="${{src}}" alt=""></div>`:`<div class="ph">${{esc(initials(r.nome))}}</div>`;
+  const img=src?`<div class="logo ${{dark?'dark':''}} ${{round?'round':''}}"><img loading="lazy" src="${{src}}" alt=""></div>`:`<div class="ph">${{esc(initials(r.nome))}}</div>`;
   const alts=r.grupo==='site'&&r.candidatos.length>1?`<div class="alts">`+r.candidatos.map(c=>`<a href="${{esc(c.url)}}" target="_blank" title="${{esc(c.tipo+' · '+c.formato+' · score '+c.score)}}"><img src="candidatos/${{esc(c.arquivo)}}" alt=""></a>`).join('')+`</div>`:'';
   const fonte=r.grupo==='marca'?`herdado de ${{r.herdadoDe}}`:r.fonte;
   return `<div class="card">${{img}}<div class="nm" title="${{esc(r.nomeCompleto)}}">${{esc(r.nome)}}</div>
@@ -76,7 +78,7 @@ function render(){{
   <span class="tag ${{r.grupo}}">${{esc(fonte)}}</span>
   <div class="meta">${{esc(r.tipo)}}${{r.sistema?' · '+esc(r.sistema):''}}${{r.site?' · <a href="'+esc(/^https?:/.test(r.site)?r.site:'https://'+r.site)+'" target="_blank">site</a>':''}}${{r.uri?' · <a href="'+esc(r.uri)+'" target="_blank">origem</a>':''}}</div>${{alts}}</div>`;}}).join('');
 }}
-for(const id of ['q','fonte','tipo','part','dark'])document.getElementById(id).addEventListener('input',render);render();
+for(const id of ['q','fonte','tipo','part','dark','round'])document.getElementById(id).addEventListener('input',render);render();
 </script></body></html>"""
     (ROOT / "index.html").write_text(page, encoding="utf-8")
     # copia os candidatos para a pasta candidatos/ (só os referenciados)

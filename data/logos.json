@@ -883,7 +883,8 @@
    "256": "logos/png-256/01658426.png",
    "128": "logos/png-128/01658426.png",
    "originalPx": 330
-  }
+  },
+  "fundoEstendido": "#ffcc00"
  },
  "01667352": {
   "svg": "logos/svg/01667352.svg",
@@ -1102,7 +1103,8 @@
    "256": "logos/png-256/01852137.png",
    "128": "logos/png-128/01852137.png",
    "originalPx": 280
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "01858774": {
   "svg": "logos/svg/01858774.svg",
@@ -1422,7 +1424,8 @@
    "256": "logos/png-256/02318507.png",
    "128": "logos/png-128/02318507.png",
    "originalPx": 400
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "02335109": {
   "svg": "logos/svg/02335109.svg",
@@ -2521,7 +2524,8 @@
    "256": "logos/png-256/03674133.png",
    "128": "logos/png-128/03674133.png",
    "originalPx": 218
-  }
+  },
+  "fundoEstendido": "#07844a"
  },
  "03732359": {
   "svg": "logos/svg/03732359.svg",
@@ -2604,7 +2608,8 @@
    "256": "logos/png-256/03817702.png",
    "128": "logos/png-128/03817702.png",
    "originalPx": 232
-  }
+  },
+  "fundoEstendido": "#1ccc67"
  },
  "03844699": {
   "svg": null,
@@ -2653,7 +2658,8 @@
    "256": "logos/png-256/03881423.png",
    "128": "logos/png-128/03881423.png",
    "originalPx": 290
-  }
+  },
+  "fundoEstendido": "#383838"
  },
  "03941182": {
   "svg": "logos/svg/03941182.svg",
@@ -3110,7 +3116,8 @@
    "256": "logos/png-256/04608925.png",
    "128": "logos/png-128/04608925.png",
    "originalPx": 320
-  }
+  },
+  "fundoEstendido": "#49954a"
  },
  "04632856": {
   "svg": "logos/svg/04632856.svg",
@@ -3261,7 +3268,8 @@
    "256": "logos/png-256/04838403.png",
    "128": "logos/png-128/04838403.png",
    "originalPx": 270
-  }
+  },
+  "fundoEstendido": "#1045c2"
  },
  "04853988": {
   "svg": "logos/svg/04853988.svg",
@@ -3360,7 +3368,8 @@
    "256": "logos/png-256/04962772.png",
    "128": "logos/png-128/04962772.png",
    "originalPx": 144
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "04985665": {
   "svg": "logos/svg/04985665.svg",
@@ -3427,7 +3436,8 @@
    "256": "logos/png-256/05097757.png",
    "128": "logos/png-128/05097757.png",
    "originalPx": 400
-  }
+  },
+  "fundoEstendido": "#f6f8f7"
  },
  "05158093": {
   "svg": "logos/svg/05158093.svg",
@@ -3630,7 +3640,8 @@
    "256": "logos/png-256/05351887.png",
    "128": "logos/png-128/05351887.png",
    "originalPx": 342
-  }
+  },
+  "fundoEstendido": "#114b8c"
  },
  "05392810": {
   "svg": "logos/svg/05392810.svg",
@@ -3849,7 +3860,8 @@
    "256": "logos/png-256/05684234.png",
    "128": "logos/png-128/05684234.png",
    "originalPx": 336
-  }
+  },
+  "fundoEstendido": "#221480"
  },
  "05856736": {
   "svg": "logos/svg/05856736.svg",
@@ -4052,7 +4064,8 @@
    "256": "logos/png-256/06255692.png",
    "128": "logos/png-128/06255692.png",
    "originalPx": 304
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "06324872": {
   "svg": "logos/svg/06324872.svg",
@@ -4322,7 +4335,8 @@
    "256": "logos/png-256/07398335.png",
    "128": "logos/png-128/07398335.png",
    "originalPx": 156
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "07412987": {
   "svg": "logos/svg/07412987.svg",
@@ -4745,7 +4759,8 @@
    "256": "logos/png-256/08422119.png",
    "128": "logos/png-128/08422119.png",
    "originalPx": 280
-  }
+  },
+  "fundoEstendido": "#131833"
  },
  "08488377": {
   "svg": "logos/svg/08488377.svg",
@@ -4929,7 +4944,8 @@
    "256": "logos/png-256/09210106.png",
    "128": "logos/png-128/09210106.png",
    "originalPx": 420
-  }
+  },
+  "fundoEstendido": "#004b44"
  },
  "09343038": {
   "svg": "logos/svg/09343038.svg",
@@ -5215,7 +5231,8 @@
    "256": "logos/png-256/10314753.png",
    "128": "logos/png-128/10314753.png",
    "originalPx": 190
-  }
+  },
+  "fundoEstendido": "#faf4ef"
  },
  "10319386": {
   "svg": "logos/svg/10319386.svg",
@@ -5380,7 +5397,8 @@
    "256": "logos/png-256/10789035.png",
    "128": "logos/png-128/10789035.png",
    "originalPx": 310
-  }
+  },
+  "fundoEstendido": "#fcfcfc"
  },
  "10808037": {
   "svg": "logos/svg/10808037.svg",
@@ -5429,7 +5447,8 @@
    "256": "logos/png-256/11165756.png",
    "128": "logos/png-128/11165756.png",
    "originalPx": 380
-  }
+  },
+  "fundoEstendido": "#6c6c6b"
  },
  "11275560": {
   "svg": "logos/svg/11275560.svg",
@@ -5493,7 +5512,8 @@
    "256": "logos/png-256/11760553.png",
    "128": "logos/png-128/11760553.png",
    "originalPx": 332
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "11907520": {
   "svg": "logos/svg/11907520.svg",
@@ -5648,13 +5668,14 @@
    "uri": "https://www.westernunion.com/staticassets/media/logo_symbol_mobile.svg",
    "sha256": "0d45ac97036533caef67fb1220a980e5e5360eea0817ceaacc03a3379ca20d6a"
   },
-  "sha256Arquivo": "65693b83983c223347c315c267ff34b2eb6ea148c4a79ede6811ac21c331146e",
+  "sha256Arquivo": "454d5518ba63b21a0e37983efd8744c6cd227e2adb7c9d769bd9dd7fd75d888b",
   "sanitizado": true,
   "raster": {
    "512": "logos/png-512/13720915.png",
    "256": "logos/png-256/13720915.png",
    "128": "logos/png-128/13720915.png"
-  }
+  },
+  "fundoEstendido": "#000000"
  },
  "13776742": {
   "svg": "logos/svg/13776742.svg",
@@ -5816,7 +5837,8 @@
    "256": "logos/png-256/14821124.png",
    "128": "logos/png-128/14821124.png",
    "originalPx": 290
-  }
+  },
+  "fundoEstendido": "#242424"
  },
  "14913919": {
   "svg": "logos/svg/14913919.svg",
@@ -5930,7 +5952,8 @@
    "256": "logos/png-256/16695922.png",
    "128": "logos/png-128/16695922.png",
    "originalPx": 102
-  }
+  },
+  "fundoEstendido": "#17241e"
  },
  "16721078": {
   "svg": "logos/svg/16721078.svg",
@@ -5980,7 +6003,8 @@
    "256": "logos/png-256/16876258.png",
    "128": "logos/png-128/16876258.png",
    "originalPx": 328
-  }
+  },
+  "fundoEstendido": "#22436a"
  },
  "17028875": {
   "svg": "logos/svg/17028875.svg",
@@ -6094,7 +6118,8 @@
    "256": "logos/png-256/17768068.png",
    "128": "logos/png-128/17768068.png",
    "originalPx": 240
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "17819084": {
   "svg": null,
@@ -6110,7 +6135,8 @@
    "256": "logos/png-256/17819084.png",
    "128": "logos/png-128/17819084.png",
    "originalPx": 210
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "17826860": {
   "svg": null,
@@ -6126,7 +6152,8 @@
    "256": "logos/png-256/17826860.png",
    "128": "logos/png-128/17826860.png",
    "originalPx": 420
-  }
+  },
+  "fundoEstendido": "#262625"
  },
  "18189547": {
   "svg": "logos/svg/18189547.svg",
@@ -6174,7 +6201,8 @@
    "256": "logos/png-256/18639407.png",
    "128": "logos/png-128/18639407.png",
    "originalPx": 422
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "18966739": {
   "svg": "logos/svg/18966739.svg",
@@ -6323,7 +6351,8 @@
    "256": "logos/png-256/20018183.png",
    "128": "logos/png-128/20018183.png",
    "originalPx": 256
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "20062766": {
   "svg": "logos/svg/20062766.svg",
@@ -6356,7 +6385,8 @@
    "256": "logos/png-256/20110153.png",
    "128": "logos/png-128/20110153.png",
    "originalPx": 400
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "20155248": {
   "svg": null,
@@ -6372,7 +6402,8 @@
    "256": "logos/png-256/20155248.png",
    "128": "logos/png-128/20155248.png",
    "originalPx": 80
-  }
+  },
+  "fundoEstendido": "#f2f2f2"
  },
  "20308187": {
   "svg": "logos/svg/20308187.svg",
@@ -6420,7 +6451,8 @@
    "256": "logos/png-256/20757199.png",
    "128": "logos/png-128/20757199.png",
    "originalPx": 290
-  }
+  },
+  "fundoEstendido": "#3c2712"
  },
  "20855875": {
   "svg": "logos/svg/20855875.svg",
@@ -6468,7 +6500,8 @@
    "256": "logos/png-256/21332862.png",
    "128": "logos/png-128/21332862.png",
    "originalPx": 322
-  }
+  },
+  "fundoEstendido": "#024eff"
  },
  "21661202": {
   "svg": "logos/svg/21661202.svg",
@@ -6552,7 +6585,8 @@
    "256": "logos/png-256/21995256.png",
    "128": "logos/png-128/21995256.png",
    "originalPx": 330
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "22610500": {
   "svg": null,
@@ -6700,7 +6734,8 @@
    "512": "logos/png-512/23862762.png",
    "256": "logos/png-256/23862762.png",
    "128": "logos/png-128/23862762.png"
-  }
+  },
+  "fundoEstendido": "#ffd900"
  },
  "23949522": {
   "svg": "logos/svg/23949522.svg",
@@ -6867,7 +6902,8 @@
    "256": "logos/png-256/25104230.png",
    "128": "logos/png-128/25104230.png",
    "originalPx": 200
-  }
+  },
+  "fundoEstendido": "#000000"
  },
  "25353939": {
   "svg": "logos/svg/25353939.svg",
@@ -7189,7 +7225,8 @@
    "256": "logos/png-256/26264220.png",
    "128": "logos/png-128/26264220.png",
    "originalPx": 164
-  }
+  },
+  "fundoEstendido": "#010312"
  },
  "26408161": {
   "svg": "logos/svg/26408161.svg",
@@ -7372,7 +7409,8 @@
    "256": "logos/png-256/27810157.png",
    "128": "logos/png-128/27810157.png",
    "originalPx": 228
-  }
+  },
+  "fundoEstendido": "#15803d"
  },
  "28127603": {
   "svg": "logos/svg/28127603.svg",
@@ -7420,7 +7458,8 @@
    "256": "logos/png-256/28220872.png",
    "128": "logos/png-128/28220872.png",
    "originalPx": 464
-  }
+  },
+  "fundoEstendido": "#1e232c"
  },
  "29408213": {
   "svg": null,
@@ -7436,7 +7475,8 @@
    "256": "logos/png-256/29408213.png",
    "128": "logos/png-128/29408213.png",
    "originalPx": 246
-  }
+  },
+  "fundoEstendido": "#14191c"
  },
  "29477089": {
   "svg": null,
@@ -7452,7 +7492,8 @@
    "256": "logos/png-256/29477089.png",
    "128": "logos/png-128/29477089.png",
    "originalPx": 194
-  }
+  },
+  "fundoEstendido": "#000000"
  },
  "30306294": {
   "svg": "logos/svg/30306294.svg",
@@ -7517,7 +7558,8 @@
    "256": "logos/png-256/30980539.png",
    "128": "logos/png-128/30980539.png",
    "originalPx": 358
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "31166683": {
   "svg": null,
@@ -7533,7 +7575,8 @@
    "256": "logos/png-256/31166683.png",
    "128": "logos/png-128/31166683.png",
    "originalPx": 198
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "31531997": {
   "svg": null,
@@ -7549,7 +7592,8 @@
    "256": "logos/png-256/31531997.png",
    "128": "logos/png-128/31531997.png",
    "originalPx": 218
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "31680151": {
   "svg": "logos/svg/31680151.svg",
@@ -7598,7 +7642,8 @@
    "256": "logos/png-256/31841474.png",
    "128": "logos/png-128/31841474.png",
    "originalPx": 206
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "31872495": {
   "svg": "logos/svg/31872495.svg",
@@ -7877,7 +7922,8 @@
    "256": "logos/png-256/33207641.png",
    "128": "logos/png-128/33207641.png",
    "originalPx": 318
-  }
+  },
+  "fundoEstendido": "#feffff"
  },
  "33264668": {
   "svg": "logos/svg/33264668.svg",
@@ -8026,7 +8072,8 @@
    "256": "logos/png-256/33630661.png",
    "128": "logos/png-128/33630661.png",
    "originalPx": 192
-  }
+  },
+  "fundoEstendido": "#021a44"
  },
  "33735811": {
   "svg": null,
@@ -8042,7 +8089,8 @@
    "256": "logos/png-256/33735811.png",
    "128": "logos/png-128/33735811.png",
    "originalPx": 240
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "34006497": {
   "svg": "logos/svg/34006497.svg",
@@ -8108,7 +8156,8 @@
    "256": "logos/png-256/34471744.png",
    "128": "logos/png-128/34471744.png",
    "originalPx": 258
-  }
+  },
+  "fundoEstendido": "#281f5e"
  },
  "34678263": {
   "svg": null,
@@ -8124,7 +8173,8 @@
    "256": "logos/png-256/34678263.png",
    "128": "logos/png-128/34678263.png",
    "originalPx": 346
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "34747388": {
   "svg": null,
@@ -8140,7 +8190,8 @@
    "256": "logos/png-256/34747388.png",
    "128": "logos/png-128/34747388.png",
    "originalPx": 344
-  }
+  },
+  "fundoEstendido": "#010101"
  },
  "35136120": {
   "svg": null,
@@ -8156,7 +8207,8 @@
    "256": "logos/png-256/35136120.png",
    "128": "logos/png-128/35136120.png",
    "originalPx": 240
-  }
+  },
+  "fundoEstendido": "#fbf8f7"
  },
  "35210410": {
   "svg": "logos/svg/35210410.svg",
@@ -8189,7 +8241,8 @@
    "256": "logos/png-256/35340796.png",
    "128": "logos/png-128/35340796.png",
    "originalPx": 176
-  }
+  },
+  "fundoEstendido": "#0d0d0d"
  },
  "35523352": {
   "svg": "logos/svg/35523352.svg",
@@ -8222,7 +8275,8 @@
    "256": "logos/png-256/35534511.png",
    "128": "logos/png-128/35534511.png",
    "originalPx": 302
-  }
+  },
+  "fundoEstendido": "#171616"
  },
  "35542555": {
   "svg": null,
@@ -8237,7 +8291,8 @@
    "512": "logos/png-512/35542555.png",
    "256": "logos/png-256/35542555.png",
    "128": "logos/png-128/35542555.png"
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "35571249": {
   "svg": "logos/svg/35571249.svg",
@@ -8270,7 +8325,8 @@
    "256": "logos/png-256/35713491.png",
    "128": "logos/png-128/35713491.png",
    "originalPx": 350
-  }
+  },
+  "fundoEstendido": "#fcfadb"
  },
  "35977097": {
   "svg": null,
@@ -8319,7 +8375,8 @@
    "256": "logos/png-256/36586946.png",
    "128": "logos/png-128/36586946.png",
    "originalPx": 300
-  }
+  },
+  "fundoEstendido": "#f8f9fa"
  },
  "36690516": {
   "svg": null,
@@ -8534,7 +8591,8 @@
    "256": "logos/png-256/37753531.png",
    "128": "logos/png-128/37753531.png",
    "originalPx": 204
-  }
+  },
+  "fundoEstendido": "#6c6f6e"
  },
  "37763847": {
   "svg": "logos/svg/37763847.svg",
@@ -8567,7 +8625,8 @@
    "256": "logos/png-256/37839059.png",
    "128": "logos/png-128/37839059.png",
    "originalPx": 300
-  }
+  },
+  "fundoEstendido": "#0f64ce"
  },
  "37880206": {
   "svg": "logos/svg/37880206.svg",
@@ -8599,7 +8658,8 @@
    "256": "logos/png-256/38224857.png",
    "128": "logos/png-128/38224857.png",
    "originalPx": 336
-  }
+  },
+  "fundoEstendido": "#0d0d0d"
  },
  "38297374": {
   "svg": null,
@@ -8615,7 +8675,8 @@
    "256": "logos/png-256/38297374.png",
    "128": "logos/png-128/38297374.png",
    "originalPx": 330
-  }
+  },
+  "fundoEstendido": "#fefefe"
  },
  "38372267": {
   "svg": "logos/svg/38372267.svg",
@@ -8664,7 +8725,8 @@
    "256": "logos/png-256/39343350.png",
    "128": "logos/png-128/39343350.png",
    "originalPx": 338
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "39519944": {
   "svg": "logos/svg/39519944.svg",
@@ -8730,7 +8792,8 @@
    "256": "logos/png-256/39669186.png",
    "128": "logos/png-128/39669186.png",
    "originalPx": 200
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "39676772": {
   "svg": "logos/svg/39676772.svg",
@@ -8763,7 +8826,8 @@
    "256": "logos/png-256/39696395.png",
    "128": "logos/png-128/39696395.png",
    "originalPx": 310
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "39738065": {
   "svg": null,
@@ -8778,7 +8842,8 @@
    "512": "logos/png-512/39738065.png",
    "256": "logos/png-256/39738065.png",
    "128": "logos/png-128/39738065.png"
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "39908427": {
   "svg": null,
@@ -8794,7 +8859,8 @@
    "256": "logos/png-256/39908427.png",
    "128": "logos/png-128/39908427.png",
    "originalPx": 256
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "39929224": {
   "svg": null,
@@ -8810,7 +8876,8 @@
    "256": "logos/png-256/39929224.png",
    "128": "logos/png-128/39929224.png",
    "originalPx": 278
-  }
+  },
+  "fundoEstendido": "#1a1a1a"
  },
  "40083667": {
   "svg": null,
@@ -8857,7 +8924,8 @@
    "256": "logos/png-256/40475846.png",
    "128": "logos/png-128/40475846.png",
    "originalPx": 192
-  }
+  },
+  "fundoEstendido": "#000000"
  },
  "40571694": {
   "svg": "logos/svg/40571694.svg",
@@ -8889,7 +8957,8 @@
    "256": "logos/png-256/40654622.png",
    "128": "logos/png-128/40654622.png",
    "originalPx": 234
-  }
+  },
+  "fundoEstendido": "#191a1c"
  },
  "40710595": {
   "svg": null,
@@ -8920,7 +8989,8 @@
    "256": "logos/png-256/40735713.png",
    "128": "logos/png-128/40735713.png",
    "originalPx": 260
-  }
+  },
+  "fundoEstendido": "#231758"
  },
  "40820176": {
   "svg": null,
@@ -8936,7 +9006,8 @@
    "256": "logos/png-256/40820176.png",
    "128": "logos/png-128/40820176.png",
    "originalPx": 352
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "40910463": {
   "svg": null,
@@ -8952,7 +9023,8 @@
    "256": "logos/png-256/40910463.png",
    "128": "logos/png-128/40910463.png",
    "originalPx": 192
-  }
+  },
+  "fundoEstendido": "#000000"
  },
  "41180092": {
   "svg": "logos/svg/41180092.svg",
@@ -9070,7 +9142,8 @@
    "256": "logos/png-256/41791005.png",
    "128": "logos/png-128/41791005.png",
    "originalPx": 302
-  }
+  },
+  "fundoEstendido": "#f0f0f2"
  },
  "41805003": {
   "svg": "logos/svg/41805003.svg",
@@ -9137,7 +9210,8 @@
    "256": "logos/png-256/42047025.png",
    "128": "logos/png-128/42047025.png",
    "originalPx": 342
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "42547503": {
   "svg": null,
@@ -9153,7 +9227,8 @@
    "256": "logos/png-256/42547503.png",
    "128": "logos/png-128/42547503.png",
    "originalPx": 250
-  }
+  },
+  "fundoEstendido": "#162b46"
  },
  "42873828": {
   "svg": "logos/svg/42873828.svg",
@@ -9231,13 +9306,14 @@
    "uri": "https://storage.googleapis.com/pnb-openbank-pefisa-prd/LOGO_PEFISA_Prancheta.svg",
    "sha256": "a1d76e885ada88354da5c3162d90aae84c2bab28baca8da6bbeb2f50202e9f37"
   },
-  "sha256Arquivo": "ce701985a4c16d7ca7bf6c7a8070e52320667ef87132d8b7005fce4e76e771eb",
+  "sha256Arquivo": "db404faeaa3f7bdbb4d4615d57cd7e671315909af408ed6e42035b342fa8e303",
   "sanitizado": true,
   "raster": {
    "512": "logos/png-512/43180355.png",
    "256": "logos/png-256/43180355.png",
    "128": "logos/png-128/43180355.png"
-  }
+  },
+  "fundoEstendido": "#010035"
  },
  "43599047": {
   "svg": null,
@@ -9253,7 +9329,8 @@
    "256": "logos/png-256/43599047.png",
    "128": "logos/png-128/43599047.png",
    "originalPx": 248
-  }
+  },
+  "fundoEstendido": "#a8a8a8"
  },
  "43978697": {
   "svg": "logos/svg/43978697.svg",
@@ -9320,7 +9397,8 @@
    "256": "logos/png-256/44478623.png",
    "128": "logos/png-128/44478623.png",
    "originalPx": 298
-  }
+  },
+  "fundoEstendido": "#0d0e10"
  },
  "44683140": {
   "svg": null,
@@ -9335,7 +9413,8 @@
    "512": "logos/png-512/44683140.png",
    "256": "logos/png-256/44683140.png",
    "128": "logos/png-128/44683140.png"
-  }
+  },
+  "fundoEstendido": "#eae5e5"
  },
  "44704839": {
   "svg": "logos/svg/44704839.svg",
@@ -9452,7 +9531,8 @@
    "256": "logos/png-256/45331622.png",
    "128": "logos/png-128/45331622.png",
    "originalPx": 390
-  }
+  },
+  "fundoEstendido": "#7f7f7f"
  },
  "45341994": {
   "svg": null,
@@ -9468,7 +9548,8 @@
    "256": "logos/png-256/45341994.png",
    "128": "logos/png-128/45341994.png",
    "originalPx": 252
-  }
+  },
+  "fundoEstendido": "#e8eefd"
  },
  "45548763": {
   "svg": "logos/svg/45548763.svg",
@@ -9501,7 +9582,8 @@
    "256": "logos/png-256/45756448.png",
    "128": "logos/png-128/45756448.png",
    "originalPx": 204
-  }
+  },
+  "fundoEstendido": "#6c6f6e"
  },
  "45860531": {
   "svg": null,
@@ -9517,7 +9599,8 @@
    "256": "logos/png-256/45860531.png",
    "128": "logos/png-128/45860531.png",
    "originalPx": 318
-  }
+  },
+  "fundoEstendido": "#002554"
  },
  "46642294": {
   "svg": "logos/svg/46642294.svg",
@@ -9599,7 +9682,8 @@
    "256": "logos/png-256/47873449.png",
    "128": "logos/png-128/47873449.png",
    "originalPx": 174
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "48176336": {
   "svg": null,
@@ -9615,7 +9699,8 @@
    "256": "logos/png-256/48176336.png",
    "128": "logos/png-128/48176336.png",
    "originalPx": 240
-  }
+  },
+  "fundoEstendido": "#001833"
  },
  "48584954": {
   "svg": null,
@@ -9631,7 +9716,8 @@
    "256": "logos/png-256/48584954.png",
    "128": "logos/png-128/48584954.png",
    "originalPx": 248
-  }
+  },
+  "fundoEstendido": "#011d2a"
  },
  "48703388": {
   "svg": "logos/svg/48703388.svg",
@@ -9731,7 +9817,8 @@
    "256": "logos/png-256/50871921.png",
    "128": "logos/png-128/50871921.png",
    "originalPx": 322
-  }
+  },
+  "fundoEstendido": "#23201e"
  },
  "51342763": {
   "svg": "logos/svg/51342763.svg",
@@ -9797,7 +9884,8 @@
    "256": "logos/png-256/52586293.png",
    "128": "logos/png-128/52586293.png",
    "originalPx": 188
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "52833288": {
   "svg": null,
@@ -9813,7 +9901,8 @@
    "256": "logos/png-256/52833288.png",
    "128": "logos/png-128/52833288.png",
    "originalPx": 494
-  }
+  },
+  "fundoEstendido": "#030708"
  },
  "53518684": {
   "svg": "logos/svg/53518684.svg",
@@ -9913,7 +10002,8 @@
    "256": "logos/png-256/53841911.png",
    "128": "logos/png-128/53841911.png",
    "originalPx": 346
-  }
+  },
+  "fundoEstendido": "#f8f8f8"
  },
  "53908413": {
   "svg": "logos/svg/53908413.svg",
@@ -10043,7 +10133,8 @@
    "256": "logos/png-256/54811417.png",
    "128": "logos/png-128/54811417.png",
    "originalPx": 256
-  }
+  },
+  "fundoEstendido": "#27d896"
  },
  "55823094": {
   "svg": null,
@@ -10090,7 +10181,8 @@
    "256": "logos/png-256/57030391.png",
    "128": "logos/png-128/57030391.png",
    "originalPx": 304
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "57824223": {
   "svg": null,
@@ -10106,7 +10198,8 @@
    "256": "logos/png-256/57824223.png",
    "128": "logos/png-128/57824223.png",
    "originalPx": 188
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "58160789": {
   "svg": "logos/svg/58160789.svg",
@@ -10386,13 +10479,14 @@
    "uri": "https://ri.daycoval.com.br/Content/images/empresas/logo-D.svg",
    "sha256": "bc2f4ad0c46c3da4a379e273695c18c212a449c80080d851235075d08b4a3a48"
   },
-  "sha256Arquivo": "36ee64f2c798b53a9f1a7c7302f318e90529d4de51c8bfe9930227b2ebe366f9",
+  "sha256Arquivo": "fb6d41be3af4cb1eeacb6b1b6230faf58cfd9fba803295169c408a615f7997f8",
   "sanitizado": true,
   "raster": {
    "512": "logos/png-512/62232889.png",
    "256": "logos/png-256/62232889.png",
    "128": "logos/png-128/62232889.png"
-  }
+  },
+  "fundoEstendido": "#001c55"
  },
  "62285390": {
   "svg": "logos/svg/62285390.svg",
@@ -10577,7 +10671,8 @@
    "256": "logos/png-256/65697260.png",
    "128": "logos/png-128/65697260.png",
    "originalPx": 254
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "66259110": {
   "svg": "logos/svg/66259110.svg",
@@ -10746,7 +10841,8 @@
    "256": "logos/png-256/68757681.png",
    "128": "logos/png-128/68757681.png",
    "originalPx": 320
-  }
+  },
+  "fundoEstendido": "#ebebeb"
  },
  "68900810": {
   "svg": "logos/svg/68900810.svg",
@@ -11455,7 +11551,8 @@
    "256": "logos/png-256/74828799.png",
    "128": "logos/png-128/74828799.png",
    "originalPx": 300
-  }
+  },
+  "fundoEstendido": "#1d428a"
  },
  "76059997": {
   "svg": "logos/svg/76059997.svg",
@@ -12149,7 +12246,8 @@
    "256": "logos/png-256/82842386.png",
    "128": "logos/png-128/82842386.png",
    "originalPx": 316
-  }
+  },
+  "fundoEstendido": "#ffffff"
  },
  "83836114": {
   "svg": "logos/svg/83836114.svg",
