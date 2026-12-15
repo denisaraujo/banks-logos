@@ -92,4 +92,17 @@ for(const id of ['q','fonte','tipo','part','dark','round'])document.getElementBy
                     shutil.copyfile(c["arquivo"], cdir / Path(c["arquivo"]).name)
     print(f"index.html gerado: {com}/{total} com logo, {svg} svg; candidatos copiados: {len(list(cdir.glob('*')))}")
 
+
+    # preview.html: cópia do index.html com os logos embutidos em base64 e sem os candidatos.
+    # É um arquivo único, abre em qualquer navegador sem a pasta logos/ ao lado (bom para mandar por e-mail).
+    import re, base64
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    def uri(m):
+        path = m.group(2); mime = "image/svg+xml" if path.endswith(".svg") else "image/png"
+        return f'"{m.group(1)}": "data:{mime};base64,{base64.b64encode((ROOT / path).read_bytes()).decode()}"'
+    html = re.sub(r'"(svg|png)":\s*"(logos/(?:svg|png)/\d{8}\.(?:svg|png))"', uri, html)
+    html = re.sub(r'"candidatos":\s*\[[^\]]*\]', '"candidatos": []', html)
+    (ROOT / "preview.html").write_text(html, encoding="utf-8")
+    print(f"preview.html gerado: {len(html)/1e6:.1f} MB, arquivo único")
+
 if __name__ == "__main__": main()

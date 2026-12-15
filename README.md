@@ -68,6 +68,10 @@ Abra `index.html` no navegador. É uma grade com os 839 participantes em 128x128
 O `index.html` carrega os arquivos de `logos/` e `candidatos/` por caminho relativo. Se o navegador bloquear
 arquivos locais, sirva a pasta com qualquer servidor estático (`python3 -m http.server`, por exemplo).
 
+**Para mandar a alguém** (PO, segurança, design): use o `preview.html`. É a mesma página com os 782 logos
+embutidos dentro do próprio arquivo (6 MB), sem as miniaturas dos candidatos. Abre com duplo clique em qualquer
+máquina, sem precisar da pasta `logos/` nem do repositório.
+
 ---
 
 ## 2. Dados
@@ -293,7 +297,7 @@ python3 -I scripts/02_collect_logos.py        # escolhe e grava logos/ e data/lo
 python3    scripts/10_square_background.py    # estende o fundo dos logos retangulares ao quadrado (playwright + chromium)
 python3 -I scripts/08_sanitize_svg.py         # sanitiza logos/svg/ in loco; sai com erro se algum for rejeitado
 python3    scripts/09_rasterize.py            # PNGs em logos/png-512, png-256 e png-128 (playwright + chromium)
-python3 -I scripts/06_build_index.py          # index.html e candidatos/
+python3 -I scripts/06_build_index.py          # index.html, preview.html e candidatos/
 python3 -I scripts/test_sanitize.py           # (opcional) testes do sanitizador
 ```
 
@@ -335,6 +339,7 @@ data/sites_*.json           sites localizados para quem não tinha
 data/bcb/                   bases brutas do BCB e do Open Finance (14/12/2026)
 candidatos/                 miniaturas alternativas, só para a página de conferência
 index.html                  página de conferência (128x128)
+preview.html                a mesma página em arquivo único, com os logos embutidos (para enviar)
 scripts/                    pipeline de geração (tabela abaixo)
 docs/design.md              decisões de projeto
 ```
@@ -352,7 +357,7 @@ docs/design.md              decisões de projeto
 | `10_square_background.py` | Detecta logos retangulares de fundo sólido e estende a cor ao quadrado (seção 3.2). | `logos/svg/`, `logos/png/`, `fundo_overrides.json` | `logos/svg/` e `logos/png/` (in loco), `data/fundo_estendido.json`, `logos.json` (`fundoEstendido`) | sim, 6º |
 | `08_sanitize_svg.py` | Sanitiza todos os SVGs por allowlist (seção 3.1); rejeita o que tiver item proibido e sai com erro. | `logos/svg/` | `logos/svg/` (in loco), `data/svg_sanitizacao.json`, `data/rejeitados/`, `logos.json` (`sanitizado`, `sha256Arquivo`) | sim, 7º |
 | `09_rasterize.py` | Renderiza cada logo no Chromium e gera os PNGs quadrados em 512, 256 e 128 px. | `logos/svg/`, `logos/png/` | `logos/png-512/`, `png-256/`, `png-128/`, `logos.json` (`raster`) | sim, 8º |
-| `06_build_index.py` | Gera a página de conferência e copia as miniaturas dos candidatos alternativos. | `participantes.json`, `logos.json`, `candidatos_sites.json` | `index.html`, `candidatos/` | sim, 9º |
+| `06_build_index.py` | Gera a página de conferência e copia as miniaturas dos candidatos alternativos. | `participantes.json`, `logos.json`, `candidatos_sites.json` | `index.html`, `preview.html`, `candidatos/` | sim, 9º |
 | `test_sanitize.py` | Testa o sanitizador com SVGs maliciosos e benignos. | — | — | opcional |
 
 A numeração dos scripts reflete a ordem em que foram escritos, não a de execução; siga a coluna "No pipeline?".
