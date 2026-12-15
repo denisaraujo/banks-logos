@@ -1,61 +1,242 @@
 # banks-logos
 
-Base de logos (SVG, com fallback PNG) de **todos os participantes ativos do Pix** no Brasil, com os arquivos
-nomeados pelo **ISPB** de cada participante.
+Banco de imagens com o **logo de todos os participantes ativos do Pix** no Brasil, em SVG (com fallback em PNG),
+nomeados **apenas pelo ISPB** de cada participante.
 
 ```
-logos/svg/00000000.svg   -> Banco do Brasil
-logos/svg/00360305.svg   -> Caixa Econômica Federal
-logos/png/<ispb>.png     -> só quando não há SVG disponível
+logos/svg/00360305.svg   → Caixa Econômica Federal
+logos/svg/00000000.svg   → Banco do Brasil
+logos/svg/60701190.svg   → Itaú Unibanco
+logos/png/<ispb>.png     → só existe quando não há SVG disponível
 ```
 
-- **Fonte da lista**: Banco Central do Brasil, *Relação de participantes do SPI* (`data/bcb/participantes-spi-AAAAMMDD.csv`).
-  O BCB publica um arquivo por dia e mantém só o do dia online: `https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-AAAAMMDD.csv`.
-- **Chave**: ISPB (8 dígitos, com zeros à esquerda). É único por participante e igual à raiz do CNPJ.
-- **Conferência visual**: abra `index.html` (grade com todos os participantes em 128x128, filtros por fonte, tipo e participação direta/indireta; fundo claro ou escuro).
+Base: lista oficial do Banco Central (**839 participantes em 14/12/2026**). Cobertura atual: **782 com logo**
+(645 em SVG, 137 só em PNG) e 57 sem logo.
 
-## Arquivos de dados
+---
 
-| Arquivo | Conteúdo |
+## 1. Como usar
+
+### Servir os logos a partir de um servidor próprio
+
+A pasta `logos/` é autossuficiente. Copie-a para qualquer servidor de arquivos estáticos (nginx, S3, CDN interna) e
+monte a URL pelo ISPB:
+
+```
+https://seu-servidor/logos/svg/<ISPB>.svg
+https://seu-servidor/logos/png/<ISPB>.png
+```
+
+Regras:
+
+- O ISPB tem **8 dígitos, com zeros à esquerda** (`00000000` é o Banco do Brasil). Ele é único por participante e
+  coincide com a raiz do CNPJ em 100% dos casos.
+- Para cada ISPB existe **no máximo um** arquivo: ou `svg/<ispb>.svg` ou `png/<ispb>.png`, nunca os dois.
+- Para saber se um ISPB tem logo, e em que formato, consulte `data/logos.json` (abaixo) ou simplesmente teste a
+  existência do arquivo.
+- Participantes sem logo estão em `data/sem_logo.json`. Mostre um placeholder (iniciais do nome, por exemplo).
+
+### Conferir visualmente
+
+Abra `index.html` no navegador. É uma grade com os 839 participantes em 128x128, com:
+
+- busca por nome, ISPB ou código COMPE;
+- filtro por **fonte** do logo (Open Finance, rzmt, manual, herança de marca, site oficial, sem logo);
+- filtro por tipo de instituição e por participação direta/indireta no SPI;
+- opção **fundo escuro**, para logos brancos sobre transparente;
+- para os logos vindos de sites oficiais, as miniaturas dos **candidatos alternativos** encontrados na mesma
+  página (pasta `candidatos/`), para você escolher outro se o automático errou.
+
+O `index.html` carrega os arquivos de `logos/` e `candidatos/` por caminho relativo. Se o navegador bloquear
+arquivos locais, sirva a pasta com qualquer servidor estático (`python3 -m http.server`, por exemplo).
+
+---
+
+## 2. Dados
+
+| Arquivo | O que é |
 |---|---|
-| `data/participantes.json` | Um registro por ISPB: nome, CNPJ, COMPE (quando existe), tipo de participação, tipo de instituição, sistema cooperativo, marca, site e domínios verificados no BCB. |
-| `data/logos.json` | Para cada ISPB com logo: caminho do arquivo, fonte (`openfinance`, `rzmt/...`, `manual`, `marca`, `site/...`), URI de origem, SHA-256 e, para herança de marca, o ISPB de onde o logo foi herdado. |
-| `data/sem_logo.json` | Participantes ainda sem logo. |
-| `data/candidatos_sites.json` | Candidatos coletados nos sites oficiais (todos, com pontuação), para revisão. |
-| `data/manual_logos.json` | Logos escolhidos manualmente (ISPB -> arquivo/URL). |
-| `data/brand_anchors.json` | ISPB âncora de cada sistema cooperativo sem logo no Open Finance. |
-| `data/site_overrides.json` | (opcional) Para um ISPB, prefixo do SHA-256 do candidato preferido, ou `null` para não usar nenhum candidato de site. |
-| `data/bcb/` | Cópias brutas das bases do BCB e do diretório Open Finance usadas na geração. |
+| `data/participantes.json` | Um registro por ISPB (839): nome, nome reduzido, CNPJ, COMPE (quando existe), tipo de participação no SPI (direta/indireta), modalidade Pix, data de início, tipo de instituição, sistema cooperativo, filiação (central), marca, site e domínios verificados no BCB. |
+| `data/logos.json` | Para cada ISPB com logo (782): caminho do arquivo e **proveniência**: `fonte.tipo`, URI de origem, SHA-256 e, no caso de herança de marca, o ISPB de onde o logo foi copiado (`herdadoDe`). Logos de site trazem `revisar: true`. |
+| `data/sem_logo.json` | Os 57 participantes ainda sem logo, com os mesmos campos de `participantes.json`. |
+| `data/manual_logos.json` | Escolhas manuais: ISPB → arquivo (ou URL) e nota. Entradas com `"forcar": true` passam na frente de todas as outras fontes (é o caso do logo oficial da Caixa, em `data/manual/00360305.svg`). |
+| `data/brand_anchors.json` | Para sistemas cooperativos sem logo no Open Finance, o ISPB "âncora" de onde as filiadas herdam o logo (Credisis, Uniprime, Sulcredi). |
+| `data/site_overrides.json` | Para logos vindos de sites: ISPB → prefixo do SHA-256 do candidato preferido, ou `null` para não usar nenhum candidato daquele site. |
+| `data/candidatos_sites.json` | Todos os candidatos coletados nos sites oficiais, com pontuação, formato, tamanho e caminho no cache. |
+| `data/candidatos_validacao.json` | Resultado da validação visual de cada candidato (renderiza? está vazio? é todo branco? é minúsculo?). |
+| `data/sites_manuais.json`, `data/sites_descobertos.json`, `data/sites_manuais_descobertos.json` | Sites oficiais informados à mão ou localizados por busca para participantes sem site cadastrado no BCB. |
+| `data/bcb/` | Cópias brutas das bases usadas na geração (ver seção 4). Permitem regerar tudo sem rede. |
+| `data/manual/` | Logos fornecidos diretamente pela instituição, também nomeados só pelo ISPB. |
 
-## Fontes dos logos, em ordem de prioridade
+Exemplo de registro em `data/logos.json`:
 
-1. **Open Finance Brasil** (`CustomerFriendlyLogoUri` do diretório de participantes): SVG publicado pela própria instituição.
-2. **rzmt/logos-bancos-br** (MIT): só os logos próprios, não os herdados por marca.
-3. **Manual** (`data/manual_logos.json`): hoje, arquivos do repositório Tgentil/Bancos-em-SVG.
-4. **Herança de marca**: cooperativas filiadas a Sicoob, Sicredi, Cresol, Unicred, Ailos, Credisis, Uniprime, Sulcredi e Sisprime
-   (filiação confirmada na base Olinda do BCB) recebem o logo do sistema; empresas do mesmo conglomerado idem.
-5. **Site oficial** (marcados com `revisar: true`): imagem/SVG de logo encontrado no cabeçalho do site cadastrado no BCB
-   ou localizado por busca; quando o arquivo original não é acessível, screenshot 2x do elemento do logo (PNG).
+```json
+"00360305": {
+  "svg": "logos/svg/00360305.svg",
+  "png": null,
+  "fonte": {
+    "tipo": "manual",
+    "uri": "data/manual/00360305.svg",
+    "sha256": "f0e79d79…",
+    "nota": "Fornecido pela Caixa (light icon.svg), substitui o logo do Open Finance"
+  }
+}
+```
 
-## Como regenerar
+Valores de `fonte.tipo`:
+
+| `fonte.tipo` | Quantidade | Significado |
+|---|---|---|
+| `marca` | 511 | Logo herdado de outro ISPB da mesma marca (ver seção 3). |
+| `site/...` | 144 | Capturado no site oficial da instituição. O sufixo diz como: `img` (imagem com "logo" no nome), `svg-inline` ou `pw-svg` (SVG embutido na página), `pw-shot-*` (screenshot 2x do elemento do logo, PNG), `apple-touch-icon`, `icon`, `og:image`. **Marcados para revisão.** |
+| `openfinance` | 67 | SVG publicado pela própria instituição no diretório do Open Finance Brasil. |
+| `rzmt/...` | 51 | Copiado do repositório [rzmt/logos-bancos-br](https://github.com/rzmt/logos-bancos-br) (MIT), apenas logos próprios da instituição. |
+| `manual` | 9 | Escolhido à mão: o logo da Caixa e arquivos do repositório [Tgentil/Bancos-em-SVG](https://github.com/Tgentil/Bancos-em-SVG). |
+
+---
+
+## 3. De onde vieram os logos
+
+Ordem de prioridade do pipeline (a primeira fonte que tiver o logo vence):
+
+0. **Manual forçado** (`"forcar": true` em `manual_logos.json`): logo oficial fornecido pela própria instituição.
+1. **Open Finance Brasil**: campo `CustomerFriendlyLogoUri` do diretório público de participantes
+   (`https://data.directory.openbankingbrasil.org.br/participants`), indexado pela raiz do CNPJ, que é o ISPB.
+   É a melhor fonte: SVG publicado pela própria instituição para ser exibido por terceiros.
+2. **rzmt/logos-bancos-br**: coleção aberta já nomeada por ISPB. Só aproveitamos os logos próprios, não os que
+   o projeto herda por marca (fazemos nossa própria herança, mais completa).
+3. **Manual**: arquivos escolhidos à mão, hoje do repositório Tgentil/Bancos-em-SVG (Credisis, Uniprime, Sulcredi,
+   Banco Topázio, Banco Industrial do Brasil, Bees, Conta Simples, UzziPay).
+4. **Herança de marca**: 539 dos 839 participantes são cooperativas de crédito, e 516 delas pertencem a sistemas
+   com marca única. A filiação foi confirmada na base Olinda do BCB (`SedesCooperativas.FILIACAO`), não só pelo nome,
+   o que pega cooperativas cujo nome não cita o sistema. Cada filiada recebe uma cópia do logo do sistema:
+
+   | Sistema | Participantes |
+   |---|---|
+   | Sicoob | 302 |
+   | Sicredi | 97 |
+   | Cresol | 53 |
+   | Unicred | 25 |
+   | Ailos | 14 |
+   | Credisis | 12 |
+   | Uniprime | 9 |
+   | Sulcredi | 3 |
+   | Sisprime | 1 |
+
+   A mesma regra vale para empresas do mesmo conglomerado com a mesma marca (ex.: Banco Pan e Pan Financeira).
+5. **Site oficial**: para o que sobrou, o pipeline visita o site cadastrado no BCB (ou localizado por busca),
+   primeiro com HTML estático e depois com navegador (Playwright) para sites em JavaScript. Coleta imagens e SVGs
+   com "logo" no nome ou posicionados no cabeçalho, ícones (`apple-touch-icon`, `favicon`) e `og:image`; quando o
+   arquivo original não é acessível, tira um screenshot 2x do elemento. Cada candidato é renderizado e validado
+   (descarta quebrado, vazio, minúsculo ou branco sobre transparente), recebe bônus se o nome da marca aparece na
+   URL e penalidade se parece marca de terceiro (Visa, Elo, WhatsApp, Instagram, etc.). O melhor é escolhido,
+   mas **é a fonte menos confiável**: confira na página e corrija com `site_overrides.json`.
+
+### Por que 57 ficaram sem logo
+
+São instituições de pagamento, SCDs e cooperativas pequenas cujo site não existe, está fora do ar, bloqueia acesso
+automatizado (Cloudflare, CloudFront) ou não tem nenhuma imagem de logo (só texto). A lista completa, com o site
+conhecido de cada uma, está em `data/sem_logo.json`. Para adicionar um logo a qualquer delas, use
+`data/manual_logos.json` (seção 5).
+
+---
+
+## 4. A lista de participantes
+
+Fonte: Banco Central do Brasil, **Relação de participantes do SPI** (Sistema de Pagamentos Instantâneos).
+
+- URL: `https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-AAAAMMDD.csv`
+  (o BCB publica um arquivo por dia e mantém online **só o do dia**; a cópia usada está em
+  `data/bcb/participantes-spi-20261214.csv`).
+- Colunas: `participante` (ISPB), `cnpj`, `nomeParticipante`, `nomeReduzidoParticipante`,
+  `modalidadeParticipacaoPix`, `tipoParticipanteSpi`, `dataHoraInicioOperacaoSpi`.
+- 839 linhas, 839 ISPBs distintos; 214 participantes diretos e 625 indiretos.
+- A lista **não traz o código COMPE** (3 dígitos). Ele foi cruzado com a lista do STR
+  (`data/bcb/ParticipantesSTR.csv`): só 241 dos 839 têm COMPE, por isso o ISPB é a chave.
+- A lista encolheu ao longo de 2026 (eram 926 no fim de 2025), principalmente por fusões de cooperativas.
+  A BrasilAPI (`/api/pix/v1/participants`) está meses defasada e por isso não foi usada.
+
+Outras bases em `data/bcb/`: `lista-participantes-instituicoes-em-adesao-pix-20261214.csv` (segunda lista do
+BCB, com tipo de instituição), `SedesCooperativas.json` (filiação das cooperativas), `SedesBancoComMultCE.json` e
+`SedesSociedades.json` (site oficial), `DominiosVerificados.json` (domínios verificados por CNPJ), todos da API
+Olinda do BCB, e `openfinance-participants-20261214.json` (diretório do Open Finance).
+
+---
+
+## 5. Manutenção
+
+### Trocar o logo de um ISPB
+
+1. Salve o arquivo como `data/manual/<ISPB>.svg` (ou `.png`).
+2. Em `data/manual_logos.json`, adicione:
+   ```json
+   "<ISPB>": {"file": "data/manual/<ISPB>.svg", "nota": "de onde veio", "forcar": true}
+   ```
+   Sem `forcar`, a entrada só é usada se nenhuma fonte anterior (Open Finance, rzmt) tiver o logo.
+3. Rode `python3 -I scripts/02_collect_logos.py` e `python3 -I scripts/06_build_index.py`.
+
+### Escolher outro candidato de site
+
+Na página, passe o mouse nas miniaturas do card para ver tipo, formato e pontuação, e clique para abrir o original.
+Em `data/site_overrides.json`, coloque o ISPB e os primeiros caracteres do SHA-256 do candidato (o nome do arquivo em
+`candidatos/` é `<ispb>-<sha12>.<ext>`), ou `null` para descartar todos. Depois rode os scripts 02 e 06.
+
+### Atualizar quando o BCB mudar a lista
 
 ```bash
-python3 -I scripts/01_build_participants.py   # participantes.json a partir das bases do BCB
-python3 -I scripts/03_scrape_sites.py         # candidatos via HTML estático dos sites
-python3    scripts/05_playwright_logos.py     # candidatos via navegador (sites em JavaScript)
-python3 -I scripts/02_collect_logos.py        # escolhe/baixa os logos e grava logos/ e data/logos.json
-python3 -I scripts/06_build_index.py          # index.html
+# 1. baixe a lista do dia e as bases Olinda para data/bcb/ (ajuste a data no nome do arquivo)
+curl -o data/bcb/participantes-spi-AAAAMMDD.csv \
+  https://www.bcb.gov.br/content/estabilidadefinanceira/spi/participantes-spi-AAAAMMDD.csv
+curl -o data/bcb/ParticipantesSTR.csv https://www.bcb.gov.br/content/estabilidadefinanceira/str1/ParticipantesSTR.csv
+curl -o data/bcb/openfinance-participants-AAAAMMDD.json https://data.directory.openbankingbrasil.org.br/participants
+# SedesCooperativas, SedesBancoComMultCE, SedesSociedades, DominiosVerificados:
+#   https://olinda.bcb.gov.br/olinda/servico/Instituicoes_em_funcionamento/versao/v1/odata/<Entidade>?$top=10000&$format=json
+
+# 2. rode o pipeline
+python3 -I scripts/01_build_participants.py   # participantes.json
+python3 -I scripts/03_scrape_sites.py         # candidatos por HTML estático
+python3    scripts/05_playwright_logos.py     # candidatos por navegador (precisa de playwright + chromium)
+python3    scripts/07_validate_candidates.py  # valida os candidatos renderizando-os
+python3 -I scripts/02_collect_logos.py        # escolhe e grava logos/ e data/logos.json
+python3 -I scripts/06_build_index.py          # index.html e candidatos/
 ```
 
-Os scripts 02/03/05 usam um cache local em `/tmp/claude-0/s/.../scratchpad` (ajuste a constante `CACHE` se for rodar em outra máquina).
-Os clones de `rzmt/logos-bancos-br` e `Tgentil/Bancos-em-SVG` também são lidos dessa pasta (constantes `RZMT` e `TG`).
+Os scripts 01 e 02 apontam para os nomes de arquivo com a data `20261214`; troque a data neles ao atualizar.
+Os scripts 02, 03, 05 e 07 usam um cache local (constante `CACHE`) e os clones de `rzmt/logos-bancos-br` e
+`Tgentil/Bancos-em-SVG` (constantes `RZMT` e `TG`); ajuste os caminhos para a sua máquina.
+O `pix_participants_enriched.csv` em `data/bcb/` (classificação por tipo e marca derivada dos nomes) foi gerado
+uma vez e é lido pelo script 01; ao atualizar a lista, as novas instituições entram com tipo inferido pela base
+de cooperativas e marca igual ao nome reduzido.
 
-## Uso pelos devs
+Dependências: Python 3.11+, `beautifulsoup4`, `lxml`, `pillow`, `playwright` (e um Chromium para o script 05/07).
 
-Os arquivos em `logos/` podem ser servidos diretamente de um servidor estático: `https://seu-servidor/logos/svg/<ISPB>.svg`.
-Para saber se um ISPB tem SVG, PNG ou nada, consulte `data/logos.json` (ou verifique a existência do arquivo).
+---
 
-## Aviso
+## 6. Estrutura do repositório
 
-Os logos são marcas registradas de seus respectivos titulares e estão aqui apenas para identificação das instituições.
-A origem de cada arquivo está registrada em `data/logos.json`.
+```
+logos/svg/<ispb>.svg        645 logos em SVG                      ← o produto
+logos/png/<ispb>.png        137 logos só em PNG                   ← o produto
+data/participantes.json     os 839 participantes
+data/logos.json             índice ISPB → arquivo + proveniência
+data/sem_logo.json          os 57 sem logo
+data/manual/<ispb>.svg      logos fornecidos pela instituição
+data/manual_logos.json      escolhas manuais
+data/brand_anchors.json     âncoras de marca dos sistemas cooperativos
+data/site_overrides.json    correções dos logos vindos de sites
+data/candidatos_*.json      candidatos coletados e validação
+data/sites_*.json           sites localizados para quem não tinha
+data/bcb/                   bases brutas do BCB e do Open Finance (14/12/2026)
+candidatos/                 miniaturas alternativas, só para a página de conferência
+index.html                  página de conferência (128x128)
+scripts/                    pipeline de geração
+docs/design.md              decisões de projeto
+```
+
+---
+
+## 7. Aviso
+
+Os logos são marcas registradas de seus respectivos titulares e estão aqui unicamente para identificação das
+instituições participantes do Pix. A origem de cada arquivo está registrada em `data/logos.json`. Os logos não
+foram editados: quando o original era PNG, ele foi mantido como PNG, sem vetorização.
