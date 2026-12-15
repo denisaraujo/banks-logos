@@ -8,10 +8,12 @@ logos/svg/00360305.svg   → Caixa Econômica Federal
 logos/svg/00000000.svg   → Banco do Brasil
 logos/svg/60701190.svg   → Itaú Unibanco
 logos/png/<ispb>.png     → só existe quando não há SVG disponível
+logos/png-128/<ispb>.png → TODOS os logos rasterizados em 128x128 (também 256 e 512)
 ```
 
 Base: lista oficial do Banco Central (**839 participantes em 14/12/2026**). Cobertura atual: **782 com logo**
-(645 em SVG, 137 só em PNG) e 57 sem logo.
+(645 em SVG, 137 só em PNG) e 57 sem logo. Todos os SVGs passaram por um **sanitizador** (seção 3.1) e todos os
+782 logos existem também em PNG rasterizado, em 128, 256 e 512 px, para quem preferir não servir SVG.
 
 ---
 
@@ -35,6 +37,21 @@ Regras:
 - Para saber se um ISPB tem logo, e em que formato, consulte `data/logos.json` (abaixo) ou simplesmente teste a
   existência do arquivo.
 - Participantes sem logo estão em `data/sem_logo.json`. Mostre um placeholder (iniciais do nome, por exemplo).
+- Se preferir **não servir SVG** no app (ver seção 3.1), use `logos/png-128/`, `logos/png-256/` ou `logos/png-512/`:
+  lá existe um PNG para **todos** os 782 ISPBs com logo, quadrado, fundo transparente, logo centralizado.
+  É o caminho mais simples: um só formato, um só diretório, sem decisão por arquivo.
+
+Se for servir os SVGs, use estes cabeçalhos HTTP (defesa em profundidade, mesmo com os arquivos já sanitizados):
+
+```
+Content-Type: image/svg+xml
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; img-src data:
+Content-Disposition: inline
+```
+
+e exiba-os sempre via `<img src>` (ou `background-image`), nunca por `<svg>` inline nem `<object>`/`<iframe>`:
+dentro de `<img>` o navegador não executa script, não carrega recursos externos e não propaga eventos.
 
 ### Conferir visualmente
 
@@ -57,7 +74,8 @@ arquivos locais, sirva a pasta com qualquer servidor estático (`python3 -m http
 | Arquivo | O que é |
 |---|---|
 | `data/participantes.json` | Um registro por ISPB (839): nome, nome reduzido, CNPJ, COMPE (quando existe), tipo de participação no SPI (direta/indireta), modalidade Pix, data de início, tipo de instituição, sistema cooperativo, filiação (central), marca, site e domínios verificados no BCB. |
-| `data/logos.json` | Para cada ISPB com logo (782): caminho do arquivo e **proveniência**: `fonte.tipo`, URI de origem, SHA-256 e, no caso de herança de marca, o ISPB de onde o logo foi copiado (`herdadoDe`). Logos de site trazem `revisar: true`. |
+| `data/logos.json` | Para cada ISPB com logo (782): caminho do arquivo e **proveniência**: `fonte.tipo`, URI de origem, SHA-256 e, no caso de herança de marca, o ISPB de onde o logo foi copiado (`herdadoDe`). Logos de site trazem `revisar: true`. SVGs trazem `sanitizado: true` e `sha256Arquivo`; todos trazem `raster` com os caminhos dos PNGs em 512/256/128. |
+| `data/svg_sanitizacao.json` | Relatório do sanitizador (seção 3.1): por SVG, o que foi removido, tamanho antes/depois e SHA-256. |
 | `data/sem_logo.json` | Os 57 participantes ainda sem logo, com os mesmos campos de `participantes.json`. |
 | `data/manual_logos.json` | Escolhas manuais: ISPB → arquivo (ou URL) e nota. Entradas com `"forcar": true` passam na frente de todas as outras fontes (é o caso do logo oficial da Caixa, em `data/manual/00360305.svg`). |
 | `data/brand_anchors.json` | Para sistemas cooperativos sem logo no Open Finance, o ISPB "âncora" de onde as filiadas herdam o logo (Credisis, Uniprime, Sulcredi). |
@@ -141,6 +159,51 @@ conhecido de cada uma, está em `data/sem_logo.json`. Para adicionar um logo a q
 
 ---
 
+### 3.1 Segurança dos SVGs (sanitização)
+
+SVG é XML e, em tese, pode carregar `<script>`, eventos `onload`, `<foreignObject>` com HTML, referências a URLs
+externas (`<image href="https://...">`, `<use>`, `@import` em CSS) e entidades XML que explodem o parser.
+Nada disso é executado quando o SVG é exibido via `<img>`, mas como estes arquivos vão para o app de um banco,
+o repositório **não confia na origem**: todo SVG passa por `scripts/08_sanitize_svg.py`, que reconstrói o arquivo
+só com o que está numa **lista de permissão** (allowlist) e **falha** em qualquer item proibido.
+
+O que o sanitizador faz:
+
+| Regra | Resultado |
+|---|---|
+| Elementos fora da allowlist de desenho (`svg path g rect circle ellipse line polyline polygon text tspan defs use symbol clipPath mask linearGradient radialGradient stop pattern image title desc style filter fe*`...) | **removidos** |
+| `<script>`, `<a>`, `<foreignObject>`, `<iframe>`, `<object>`, `<embed>`, `<set>`, `<animate*>` | arquivo **rejeitado** |
+| Qualquer atributo `on*` (`onload`, `onclick`...) | arquivo **rejeitado** |
+| `href`/`xlink:href` que não seja `#id` interno ou `data:image/png|jpeg|gif|webp;base64,...` (inclui `javascript:`, `http(s):`, `data:image/svg+xml`) | arquivo **rejeitado** |
+| CSS com `@import`, `expression(`, `behavior:`, `-moz-binding` ou `url(` que não aponte para `#id` interno | arquivo **rejeitado** |
+| `<!ENTITY>` no DOCTYPE (billion laughs / XXE) | arquivo **rejeitado** |
+| Comentários, processing instructions, `<metadata>`, elementos e atributos de outros namespaces (Inkscape, Sodipodi, Adobe, RDF) e atributos desconhecidos | **removidos** |
+| Parser XML com `resolve_entities=False`, `no_network=True`, `load_dtd=False` | nunca busca nada na rede |
+
+Resultado na base atual: **645 arquivos sanitizados, 0 rejeitados**, 45 com algo removido (só lixo de editor:
+atributos Inkscape/Sodipodi, `data-name`, `enable-background`, `<metadata>` RDF). O relatório por arquivo está em
+`data/svg_sanitizacao.json` (o que foi removido, bytes antes/depois, SHA-256 do arquivo final), e cada entrada de
+`data/logos.json` ganhou `sanitizado: true` e `sha256Arquivo` (hash do arquivo que está em `logos/svg/`, para o
+app verificar integridade se quiser). Os únicos `<image>` restantes são 8 PNGs embutidos em base64, inspecionados
+individualmente. Antes e depois da sanitização, os 645 SVGs foram renderizados a 128 px no Chromium e comparados
+pixel a pixel: **zero diferenças**.
+
+`scripts/test_sanitize.py` exercita o sanitizador com 13 SVGs maliciosos (script, `onload`, href externo,
+`javascript:`, `foreignObject`, link, entidade XML, `@import`, `url()` externo, `animate`, SVG embutido em data URI)
+e 4 benignos; todos os maliciosos têm de ser rejeitados.
+
+Nos PNGs rasterizados, os 137 logos que só existiam em PNG foram redimensionados para o quadrado; 130 deles
+tinham original menor que 512 px e foram **ampliados** (`raster.originalPx` em `data/logos.json` guarda o tamanho
+original). Oito têm original menor que 128 px e ficam visivelmente borrados (o pior é 11703662, Travelex, com um
+ícone de 16 px); para esses vale buscar um arquivo melhor com a instituição.
+
+Mesmo assim, a recomendação para o app é a mais conservadora: **sirva os PNGs rasterizados** de `logos/png-128/`
+(ou 256/512), gerados a partir dos SVGs já sanitizados por `scripts/09_rasterize.py`. PNG é um bitmap, não tem
+superfície de ataque de script, e dispensa a discussão com a segurança. O SVG fica disponível para quem precisar
+de escala arbitrária.
+
+---
+
 ## 4. A lista de participantes
 
 Fonte: Banco Central do Brasil, **Relação de participantes do SPI** (Sistema de Pagamentos Instantâneos).
@@ -198,8 +261,14 @@ python3 -I scripts/03_scrape_sites.py         # candidatos por HTML estático
 python3    scripts/05_playwright_logos.py     # candidatos por navegador (precisa de playwright + chromium)
 python3    scripts/07_validate_candidates.py  # valida os candidatos renderizando-os
 python3 -I scripts/02_collect_logos.py        # escolhe e grava logos/ e data/logos.json
+python3 -I scripts/08_sanitize_svg.py         # sanitiza logos/svg/ in loco; sai com erro se algum for rejeitado
+python3    scripts/09_rasterize.py            # PNGs em logos/png-512, png-256 e png-128 (playwright + chromium)
 python3 -I scripts/06_build_index.py          # index.html e candidatos/
+python3 -I scripts/test_sanitize.py           # (opcional) testes do sanitizador
 ```
+
+O passo 08 é obrigatório antes de publicar: um arquivo rejeitado vai para `data/rejeitados/` e o script termina
+com código 1. O passo 02 regrava os SVGs a partir das fontes originais (não sanitizadas), por isso 08 vem depois.
 
 Os scripts 01 e 02 apontam para os nomes de arquivo com a data `20261214`; troque a data neles ao atualizar.
 Os scripts 02, 03, 05 e 07 usam um cache local (constante `CACHE`) e os clones de `rzmt/logos-bancos-br` e
@@ -217,8 +286,12 @@ Dependências: Python 3.11+, `beautifulsoup4`, `lxml`, `pillow`, `playwright` (e
 ```
 logos/svg/<ispb>.svg        645 logos em SVG                      ← o produto
 logos/png/<ispb>.png        137 logos só em PNG                   ← o produto
+logos/png-128/<ispb>.png    782 logos rasterizados 128x128        ← alternativa sem SVG
+logos/png-256/<ispb>.png    782 logos rasterizados 256x256
+logos/png-512/<ispb>.png    782 logos rasterizados 512x512
 data/participantes.json     os 839 participantes
-data/logos.json             índice ISPB → arquivo + proveniência
+data/logos.json             índice ISPB → arquivo + proveniência + sha256 + caminhos dos PNGs
+data/svg_sanitizacao.json   relatório da sanitização, por arquivo
 data/sem_logo.json          os 57 sem logo
 data/manual/<ispb>.svg      logos fornecidos pela instituição
 data/manual_logos.json      escolhas manuais
@@ -239,4 +312,6 @@ docs/design.md              decisões de projeto
 
 Os logos são marcas registradas de seus respectivos titulares e estão aqui unicamente para identificação das
 instituições participantes do Pix. A origem de cada arquivo está registrada em `data/logos.json`. Os logos não
-foram editados: quando o original era PNG, ele foi mantido como PNG, sem vetorização.
+foram alterados visualmente: a sanitização remove apenas metadados, comentários e atributos de editor (seção 3.1),
+e quando o original era PNG ele foi mantido como PNG, sem vetorização. Os PNGs de `png-128/256/512` são
+renderizações fiéis dos arquivos originais.

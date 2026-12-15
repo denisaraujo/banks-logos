@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 674.25 104.02">
+<svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" viewBox="0 0 674.25 104.02">
   <defs>
     <style>
       .cls-1 {
@@ -16,7 +15,7 @@
       <stop offset="1" stop-color="#170636"/>
     </linearGradient>
   </defs>
-  <g id="Layer_1-2" data-name="Layer 1">
+  <g id="Layer_1-2">
     <g>
       <g>
         <rect class="cls-1" x="59.54" y="59.54" width="36.72" height="36.72" transform="translate(-32.27 77.9) rotate(-45)"/>

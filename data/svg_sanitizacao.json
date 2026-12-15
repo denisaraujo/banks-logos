@@ -1,0 +1,4721 @@
+{
+ "00000000": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 695,
+  "bytesDepois": 694,
+  "sha256": "b9005e3840957316429b75a6976c61653140724cd8e6068a3fde4ef6bf0810ef"
+ },
+ "00000208": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 872,
+  "bytesDepois": 683,
+  "sha256": "22dc4f843d5d7d3a13cfc87dce0a518dc7dc9bc04170ad8a997a5406230cb817"
+ },
+ "00068987": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00075847": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "00106180": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00259231": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00309024": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00315557": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "00360305": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6577,
+  "bytesDepois": 6576,
+  "sha256": "477233ca5c2ba4e0aef7873a97de74789ceeb21d78fbb7e03b7779be8913e88d"
+ },
+ "00416968": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1620,
+  "bytesDepois": 1619,
+  "sha256": "9407d1d6616df3e6cde8887d4a4d8164798a0ac35c0bf7ce3a771d4f096ed515"
+ },
+ "00429890": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00517645": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 8451,
+  "bytesDepois": 8364,
+  "sha256": "0f634c98fd94acbb61ca6c937ce95b275d3fcb369648087d18b07070b41b1566"
+ },
+ "00655522": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 4200,
+  "bytesDepois": 4181,
+  "sha256": "caaf1d9d8ac27eb1259a6b6eea105ec6444d9394ed9018c6716f1328f0d50060"
+ },
+ "00694389": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00694877": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00707903": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00795423": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3446,
+  "bytesDepois": 3266,
+  "sha256": "9f0ebc4cedc8c2951fc35eb118bbc211aca04ba5c4bf9074216b5962199e6142"
+ },
+ "00803287": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00804046": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00815319": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00869687": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00952415": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00966246": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00968602": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "00971300": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "01009908": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01027058": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5801,
+  "bytesDepois": 5800,
+  "sha256": "a447d2db556eac59392e354bbdae25edde152575e5f384f51ed065f82f9086ac"
+ },
+ "01039011": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01060307": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01062439": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01073966": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5021,
+  "bytesDepois": 4885,
+  "sha256": "53420fc9be9fbf384003e025102f88373fe5657d0c0cce71dc10412f96d82a82"
+ },
+ "01152097": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01155801": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "01181521": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "01187961": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01205736": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01259518": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01286361": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "01374196": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01389651": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01522368": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3736,
+  "bytesDepois": 3736,
+  "sha256": "d251834541121769fc8ef3fc72b84d9b6895eca0915d801be9aeeb28a04011fa"
+ },
+ "01526924": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01559914": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01572667": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "01604998": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01609345": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01635462": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01637949": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01644264": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01667352": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01667766": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01692448": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01699652": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01705236": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01709266": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01722480": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5436,
+  "bytesDepois": 5436,
+  "sha256": "4d1ffa022da3d15e662af72dbbd8cb555041fdcb6a39a93d2ec0449182e2f82d"
+ },
+ "01727929": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "01736516": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01739375": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01760242": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "01848322": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "01858774": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1969,
+  "bytesDepois": 1968,
+  "sha256": "7f273815422a1aa3dd1803f015715ca68fa27b19b6fb20bbf99b2f709bd3e551"
+ },
+ "01864151": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02000895": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02015588": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02031139": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02038232": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02057584": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02090126": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02144899": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02173447": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02179673": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02197569": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02217068": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02232383": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02254376": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02275781": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02282165": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02309070": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "02335109": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02338666": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02347114": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "02382755": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02398976": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 12792,
+  "bytesDepois": 12612,
+  "sha256": "8ce0af12f29c6cd27289d19cf9d1b541bfc055faeaedd24c5f6c657287614117"
+ },
+ "02405189": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "02446089": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02447120": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02448310": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02448839": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02466552": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02480577": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02493000": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02528151": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02587492": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02641969": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02663426": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02682287": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1425,
+  "bytesDepois": 1424,
+  "sha256": "a1a45aaca3b1e08242ada0a84e77e3b9006d7a3825e2dd523b5c5fed16f821f0"
+ },
+ "02766672": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02794761": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02833202": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "02843443": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "02844024": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02876918": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02883398": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02904125": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02910987": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02923389": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "02924977": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "02931668": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "02934201": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "02935307": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03000142": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03015152": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "03033469": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03042597": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03046391": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "03047549": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03065046": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03102185": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03130170": {
+  "removidos": {
+   "<metadata>": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 7744,
+  "bytesDepois": 7438,
+  "sha256": "e13e7ba1fcde1be24bdc1d129d152c0c67224d6ebdabad03ed7baeddfa1c90d5"
+ },
+ "03212823": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03222753": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "03269540": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03311443": {
+  "removidos": {
+   "@enable-background": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 132577,
+  "bytesDepois": 132336,
+  "sha256": "f56aa3e48f151c23408f50a13bb9d7463d32688726c350f26d9a2d130e17d09a"
+ },
+ "03320525": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03358914": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03412878": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03419786": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03427097": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "03428338": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03459850": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03485130": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "03502131": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03519240": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03535065": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03566655": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03603683": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03612764": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03620772": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03632872": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03645752": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03662047": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03732359": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03750034": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03793242": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "03816413": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6953,
+  "bytesDepois": 6819,
+  "sha256": "2b5fafc25c30443c24a7c25f93bda95d06733437be3ca03a4fb97cabadf59eb2"
+ },
+ "03862898": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03941182": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "03965737": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "03985375": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "04013172": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04079285": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04120633": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04174720": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04181542": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04237413": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04243780": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04247370": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04261151": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "04306351": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7542,
+  "bytesDepois": 7247,
+  "sha256": "c590acf30577d3876d94f949ce9e051ed1f7bf85b9a53c1109cb04811aa344f8"
+ },
+ "04321309": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04350225": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "04355489": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "04388688": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04414354": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04445917": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "04463602": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04484490": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04490531": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "04525997": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04529074": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04572960": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04632856": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "04649337": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04663561": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "04715685": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04751713": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04831810": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "04833655": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04853988": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04876393": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "04886317": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "04902979": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 639,
+  "bytesDepois": 505,
+  "sha256": "5debd995086796c00e405d80534b9aec85f2ada4802bebfd61ba40676009bcbd"
+ },
+ "04913711": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 60568,
+  "bytesDepois": 60530,
+  "sha256": "191fec36d8256218e84bab6f4f365fb4fd969343aaa20d6a98359aeb07e3ac29"
+ },
+ "04985665": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "05036532": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05070112": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05158093": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05203605": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05220243": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05222094": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05231945": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05241145": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05241619": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05247312": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05269976": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05276770": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05277312": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05392810": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05410056": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05425526": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05439425": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "05463212": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "05463934": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05477038": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05494591": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05545390": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "05582619": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05597773": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "05667301": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05856736": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05861932": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05863726": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "05888589": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "05979692": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "05983995": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "06031727": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "06078926": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "06126780": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "06139650": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "06174009": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "06324872": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "06332931": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "06910457": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "06975532": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "07026923": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07070495": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "07115294": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2457,
+  "bytesDepois": 2427,
+  "sha256": "112befbfb6a92cb0a0a95df48bec02370935212de4be8c1cc4e310407f800d97"
+ },
+ "07122321": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07194313": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07206072": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "07237373": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1252,
+  "bytesDepois": 1055,
+  "sha256": "791df3dad87a8ef7eb675a48b42f1409164c506adf0cfcf92871b409a96b5208"
+ },
+ "07252614": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07268499": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07318874": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07320890": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07412987": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07465539": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07469260": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07494300": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "07502031": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07512780": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07599206": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07669921": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07679404": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@data-name": 5
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2188,
+  "bytesDepois": 1001,
+  "sha256": "98dd18c8d1f22f4aa0118c349c5f5e6c420e511620ed7212d106c34fc15ceb66"
+ },
+ "07714057": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "07789195": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07925729": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07946216": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "07946451": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "07958405": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "08030602": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "08041950": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "08044854": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "08055016": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "08071414": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "08075352": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "08240446": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5021,
+  "bytesDepois": 4885,
+  "sha256": "53420fc9be9fbf384003e025102f88373fe5657d0c0cce71dc10412f96d82a82"
+ },
+ "08253539": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5021,
+  "bytesDepois": 4885,
+  "sha256": "53420fc9be9fbf384003e025102f88373fe5657d0c0cce71dc10412f96d82a82"
+ },
+ "08357240": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 27757,
+  "bytesDepois": 27756,
+  "sha256": "449d9a5b63fef04726d60b455303dc51ecc71ee74f473aa970e3a094fde0b6d1"
+ },
+ "08488377": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "08560508": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "08561701": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2157,
+  "bytesDepois": 2023,
+  "sha256": "2d6954483a668de04ab1de91d51f7b37b2149857ae4a71480e07d6ea6b462b2f"
+ },
+ "08624548": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "08742188": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "08795285": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "08850613": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "09004796": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09033698": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09089356": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1236,
+  "bytesDepois": 1235,
+  "sha256": "b3fc96b4803816d4d4cb32ea1320ca9ddedf9b6f5ef0c8b1c8ace1f7e2aeba28"
+ },
+ "09343038": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "09403026": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09424988": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09463721": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "09464032": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2080,
+  "bytesDepois": 1900,
+  "sha256": "84395c4c7bc84e8f70e0026e97428d7f666298fed6d1549a347af2991fe71f78"
+ },
+ "09512539": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "09516419": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 878,
+  "bytesDepois": 877,
+  "sha256": "44cade81ed5448f6b0df34045f7d2ddefc5f9ea53d6c75751d335a405a7e3bb4"
+ },
+ "09552111": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09576849": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "09590601": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "10143499": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "10143743": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "10175348": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "10218474": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "10262276": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "10311218": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "10319386": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "10348181": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "10398952": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "10440482": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1059,
+  "bytesDepois": 1058,
+  "sha256": "2ee01bfc7e2d6ad3fc9fd0eaaa98ca74d4936501d038e1254d9f3a2fcb72a436"
+ },
+ "10506341": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3155,
+  "bytesDepois": 3154,
+  "sha256": "d5394e61858705631b282424b8695ac72c57efc58c28b24e0be6bd284f1170f1"
+ },
+ "10520232": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "10573521": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15463,
+  "bytesDepois": 15462,
+  "sha256": "ea236e9231449696935cd5093ed376b6233b568206b216dcc5c28ad379260881"
+ },
+ "10664513": {
+  "removidos": {
+   "@data-name": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2675,
+  "bytesDepois": 2616,
+  "sha256": "0d1220720a6659fc053d7ddc86a9628daeebbb1e2c8065d496a8f703000ccb02"
+ },
+ "10736214": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "10808037": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "11275560": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2889,
+  "bytesDepois": 2888,
+  "sha256": "7bcd8da12011562c1ad8667eb44aea058168d9c2de25d9a1d9bd7dc8a320320b"
+ },
+ "11351086": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1882,
+  "bytesDepois": 1746,
+  "sha256": "c3f533ee5025e356b5f429bea75f596632e26384b8c9222dcb3ce0a2d90fc262"
+ },
+ "11907520": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "11969853": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "12815827": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6388,
+  "bytesDepois": 6184,
+  "sha256": "d018b55daffe94742128035024a68db93800058dd1c3a6bcc4a1c87facab6ec7"
+ },
+ "13009717": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7934,
+  "bytesDepois": 7754,
+  "sha256": "269f0672520a08b0dc3e5656cb7bef3349c0c26624d923f75d50d5dd71d65d9d"
+ },
+ "13140088": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5809,
+  "bytesDepois": 5808,
+  "sha256": "c7ad1b3b5ba9094252616c804b93847407410f5353512c4d9f082592f1cf40f9"
+ },
+ "13203354": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 13589,
+  "bytesDepois": 13588,
+  "sha256": "6bf239843578bf9944599fc298c2031810c3ac486f86693ab0e5d7e9156e357f"
+ },
+ "13370835": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3027,
+  "bytesDepois": 3026,
+  "sha256": "ba931df35bb1588b7b5d2867977ab459871e89fc83dfdf4d123dd00ffa51ac10"
+ },
+ "13720915": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 823,
+  "bytesDepois": 643,
+  "sha256": "65693b83983c223347c315c267ff34b2eb6ea148c4a79ede6811ac21c331146e"
+ },
+ "13776742": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 16318,
+  "bytesDepois": 16317,
+  "sha256": "0083aa4f2dfbc3a2d74aee411f39244009a3c5421417c453cfccc0bf885ab4be"
+ },
+ "13884775": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 18575,
+  "bytesDepois": 18574,
+  "sha256": "f2bd6a9cc718fba225c180544d2abb396f3ca3ff47f3ff6f34705160bef947f7"
+ },
+ "13935893": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1914,
+  "bytesDepois": 1913,
+  "sha256": "10fbaabc86992c9b685d4ea031d8062d40a9f0f810177645147bc7454137fb06"
+ },
+ "14046512": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "14568725": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "14796606": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 262,
+  "bytesDepois": 261,
+  "sha256": "b2669abafeb50eeead0af3857972bea30063a16ce013cc372b4ac8ca5ce1c66d"
+ },
+ "14913919": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "15111975": {
+  "removidos": {
+   "@data-name": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2078,
+  "bytesDepois": 2058,
+  "sha256": "5eef88ebe6ab9736508c662138650aca1d9108793f1c0e94b70bfb653ee1faf9"
+ },
+ "16501555": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2415,
+  "bytesDepois": 2414,
+  "sha256": "a48681854cdf89e6bcbe9ea3d5541e02b004b3bc939c444dbf71f5bd14ed05b9"
+ },
+ "16564240": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "16651002": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "16721078": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "16779741": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "17028875": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6337,
+  "bytesDepois": 6319,
+  "sha256": "b7cab52dfa6de92fdf6481e108215b71bb6bc2c3de142eb03090bcf544ad661e"
+ },
+ "17184037": {
+  "removidos": {
+   "@data-name": 2
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 5066,
+  "bytesDepois": 4974,
+  "sha256": "205b564815ec8497ff64059aa4e539443f3fac070358bb7932ee60c79bce9179"
+ },
+ "17343510": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "17351180": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 847,
+  "bytesDepois": 775,
+  "sha256": "bf13d2a1eabce5dffa4273245b4477028aad3a3025c1bc2fb22c649ed7264c01"
+ },
+ "17361536": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "18189547": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2829,
+  "bytesDepois": 1704,
+  "sha256": "df99d0b0f4a100764e6359f1524ba2b218e2053296d1df81863c32430a66a4f4"
+ },
+ "18236120": {
+  "removidos": {
+   "@data-name": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 1541,
+  "bytesDepois": 1521,
+  "sha256": "5ede50d3bee30a0df7545b93f7c0c02f854e6db15926d2e71bae80e2d6210b13"
+ },
+ "18966739": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "19402130": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "19449602": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "19468242": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7318,
+  "bytesDepois": 7317,
+  "sha256": "340874944327e0b9ecfa4c1a6e94fe8a5a07a926d14aaa6cc5ac31450d6b0111"
+ },
+ "19540550": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 812,
+  "bytesDepois": 676,
+  "sha256": "fce9ff570550e937c947bc6618947e283f05d0aa219f77b06d05f1d41ee04f80"
+ },
+ "19869338": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "19875244": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "19962468": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "20062766": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "20308187": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3494,
+  "bytesDepois": 3358,
+  "sha256": "a2bec8d66833a95cdde91bbbf11134cd9321f83d98907912fe4b7b6c57e00750"
+ },
+ "20855875": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1704,
+  "bytesDepois": 1703,
+  "sha256": "95cd8b8a4c241786462abcb653f75b637037bfe252e57eb1bcddc615974cc0fc"
+ },
+ "21018182": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2326,
+  "bytesDepois": 2325,
+  "sha256": "fe6aae64b84c9f9a9c83baca735b71f0d75074c3234071a907251dadf837b084"
+ },
+ "21661202": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "21670187": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "21797311": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "21866694": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22656789": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22724710": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22749014": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22753982": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22760839": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "22896431": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 878,
+  "bytesDepois": 877,
+  "sha256": "44cade81ed5448f6b0df34045f7d2ddefc5f9ea53d6c75751d335a405a7e3bb4"
+ },
+ "23623636": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "23949522": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "24048910": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "24313102": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 57271,
+  "bytesDepois": 57225,
+  "sha256": "29c1a2f247cc15573a7739d4d200e5b9390cdc8a0f209e9bacd1690e9ecb9375"
+ },
+ "24431221": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "24610065": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "24654881": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "24795049": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "24830879": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25021356": {
+  "removidos": {
+   "@data-name": 2
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 1048,
+  "bytesDepois": 969,
+  "sha256": "0f0a95948fde54e0fb1a8acdc6d19dcadc9e11a23425538cdb575eb97451c7da"
+ },
+ "25353939": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25363615": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25387655": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25387713": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25395435": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25404542": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25420696": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25528753": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25536764": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25606237": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25683434": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25683475": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25743311": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "25798596": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "26014175": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "26178111": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "26178533": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "26191078": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "26408161": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "26526166": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "26529420": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "26549311": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "26555235": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "26563270": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "26960328": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "27084098": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1341,
+  "bytesDepois": 1340,
+  "sha256": "36a5623da8359fd83877fc57385ca610be4d8fc8472143648253a09f7885c4ed"
+ },
+ "27098060": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 4027,
+  "bytesDepois": 3847,
+  "sha256": "883cbb4c64c1be75193aaa7a43be375d0ece29e469071671f2fd0039f5cb11af"
+ },
+ "28127603": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3502,
+  "bytesDepois": 3279,
+  "sha256": "691fc4ce567c1d97675258c09e91beba32b4ec06d3e9b551f1c09a1e4ed228da"
+ },
+ "28195667": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7367,
+  "bytesDepois": 7366,
+  "sha256": "7c21de8eab464763df148c86f6650e0ed04f60536121d62e6634de41649d17ca"
+ },
+ "30306294": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1898,
+  "bytesDepois": 1897,
+  "sha256": "1a540d170ec367578be8871db71c1c701456f12dd2bf88e854f6dc4d15217928"
+ },
+ "30507541": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 56460,
+  "bytesDepois": 56442,
+  "sha256": "66234967f4cdcfdbeea7680f0b53496ccae489e8956f594c2623fc52ea88ca88"
+ },
+ "30723871": {
+  "removidos": {
+   "<metadata>": 1,
+   "<RDF> (http://www.w3.org/1999/02/22-rdf-syntax-ns#)": 1,
+   "<Work> (http://creativecommons.org/ns#)": 1,
+   "<format> (http://purl.org/dc/elements/1.1/)": 1,
+   "<type> (http://purl.org/dc/elements/1.1/)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 3722,
+  "bytesDepois": 3070,
+  "sha256": "996668aa38f3f8be2503f0262ddb86d83ef9c731abddcda6c7f78608690a065e"
+ },
+ "31680151": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 828,
+  "bytesDepois": 745,
+  "sha256": "bd76b23c28d968bbe1c9d92d18bcce4d5c9c2173f9f57d9e363543d5e0412595"
+ },
+ "31804966": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "31872495": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1911,
+  "bytesDepois": 1910,
+  "sha256": "94210229095759a0b49ca0e7b41534e193e2842bc4af265fa853c79bbc54a756"
+ },
+ "31880826": {
+  "removidos": {
+   "@enable-background": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 22848,
+  "bytesDepois": 22609,
+  "sha256": "1e1d7ca59625bb49a1c0b828a117499aa9a3bab2faee02dfb88a24af06e5200e"
+ },
+ "31895683": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 16540,
+  "bytesDepois": 15463,
+  "sha256": "e9bc81eb162ee442030624dcbd29cfc80a0b4311983450e427a76e22cfd43774"
+ },
+ "32074986": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2068,
+  "bytesDepois": 2068,
+  "sha256": "c70b6b12de9389d51254e28c717052145cddba786a5e3d346dea4626b3b7577a"
+ },
+ "32192325": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "<guide> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 17099,
+  "bytesDepois": 15312,
+  "sha256": "2f5c571479424616a7fa0834063cb84f02986856b0963fd70b1a23b129440a80"
+ },
+ "32345784": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1911,
+  "bytesDepois": 1910,
+  "sha256": "94210229095759a0b49ca0e7b41534e193e2842bc4af265fa853c79bbc54a756"
+ },
+ "32402502": {
+  "removidos": {
+   "@data-name": 11
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 4021,
+  "bytesDepois": 3739,
+  "sha256": "dfc956b91c614b533f86de863af9207841fa34d98a01b8bafd1099ad6b7d3d66"
+ },
+ "32428294": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "32430233": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "32467086": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "32474884": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "32615247": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "32995755": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "33264668": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1062,
+  "bytesDepois": 1030,
+  "sha256": "3be258d1a43b42c1a69e63d89ade4e8a9c1343f62c465646537e04543573de2d"
+ },
+ "33370115": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "33416108": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "33449007": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3066,
+  "bytesDepois": 3065,
+  "sha256": "1dc1adc4c09ccf3a57f6aa2f58663443543c8746b252eab4444d7c5bcc788f7e"
+ },
+ "33479023": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1291,
+  "bytesDepois": 1088,
+  "sha256": "84b9f29fa71f73ab75579578e21c39bfd0b70b3c4ded8d0a7ec780ef8e3caf7f"
+ },
+ "33579731": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "33615055": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "34006497": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2953,
+  "bytesDepois": 2947,
+  "sha256": "1855497dfa29ce5104ff2aa27442f0cc168961af0ef39d93911c49f697759575"
+ },
+ "34088029": {
+  "removidos": {
+   "@zoomAndPan": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 82982,
+  "bytesDepois": 82961,
+  "sha256": "16dd7191572e946da95641b4054b294d39c327e8f3ff13a4cfd1c8f84966f00f"
+ },
+ "34148882": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "35210410": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 11534,
+  "bytesDepois": 11533,
+  "sha256": "e724375c4f3bc8f0ab2c60ad5e05efe3224b3c48ebebf1ed46dc487d5dd1048a"
+ },
+ "35523352": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 6961,
+  "bytesDepois": 5947,
+  "sha256": "a368249074f6642e7bf735ed79dabf454eafc53683f64cd592da6fc1ae32755f"
+ },
+ "35571249": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "36000836": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 14566,
+  "bytesDepois": 14350,
+  "sha256": "5d00368f846e189423fe9fbc7d384ec39ed3bc6c5b3488405343efa7fa0fbd71"
+ },
+ "36900256": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "37076205": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "37079720": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "37241230": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1012,
+  "bytesDepois": 1011,
+  "sha256": "e429d9f3231d17d63c1ababd276ee49d03f3da99faf780390b4c32171ead64ae"
+ },
+ "37255049": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "37442605": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "37554441": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "37631058": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "37715993": {
+  "removidos": {
+   "@data-name": 2
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 1268,
+  "bytesDepois": 1189,
+  "sha256": "9d2818b6861c880bb42bb5a74a6a0154eb3f9a148c7fc48200df58adb78f4919"
+ },
+ "37763847": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1342,
+  "bytesDepois": 1336,
+  "sha256": "4a4c13ba3d25956ffb51c69563ec60594a50c2ae0e17de948388db57e5a66f36"
+ },
+ "37880206": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1568,
+  "bytesDepois": 1567,
+  "sha256": "f422409b49c9a443ecbfe31cb9e3caf9160c28a0101469a7f5c767a7743a4c73"
+ },
+ "38372267": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 75960,
+  "bytesDepois": 75927,
+  "sha256": "1f7a83de82d4df52784f1eda940b0a6a9c39a1d3fcde23961f08784289f3bee0"
+ },
+ "38588174": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "39519944": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2568,
+  "bytesDepois": 2551,
+  "sha256": "3b4eaede7dea8741b0ff00062e7834a92233ec3152bf9571af2c1358617f3464"
+ },
+ "39587424": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 947,
+  "bytesDepois": 812,
+  "sha256": "984d26a7fcd02ec14299596372479c71bffa68848a2a2ec8c1b614eb01ef6687"
+ },
+ "39664698": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5816,
+  "bytesDepois": 5815,
+  "sha256": "567efb17f99d5a29f04e3a1b6954323b792a2efdfeab71d3dc4de6d5846976a9"
+ },
+ "39676772": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 8343,
+  "bytesDepois": 8342,
+  "sha256": "2302015d18b3e8ba045c7e6d04db586966c047701e48d3c9d84aedf2eb18dad5"
+ },
+ "40571694": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1718,
+  "bytesDepois": 1717,
+  "sha256": "9aa531a33749fdadaa100baf739bbc7cd1756d07cfc1614fbab0651befb0fb35"
+ },
+ "41180092": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "41255225": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "41669227": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41697103": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41707258": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41753500": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41805003": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41931221": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "41931445": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "42873828": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "42880617": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "42887133": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "42898825": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "43180355": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 9642,
+  "bytesDepois": 9462,
+  "sha256": "ce701985a4c16d7ca7bf6c7a8070e52320667ef87132d8b7005fce4e76e771eb"
+ },
+ "43978697": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3870,
+  "bytesDepois": 3780,
+  "sha256": "88d13b57c7eccb515b9f8a5c302c88bda78794d9e022a987e1e0dba38fe20e3c"
+ },
+ "44373041": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "44469161": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "44704839": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 16912,
+  "bytesDepois": 16911,
+  "sha256": "8c264c6ad09a51b6b6542488069ac05091c7944982e33af44fb963aa19c33776"
+ },
+ "44705774": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6747,
+  "bytesDepois": 6669,
+  "sha256": "ab23f928f840a3764ae41356d5b4a0fb50670b804e0ded180430c0f51606d715"
+ },
+ "44728700": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1654,
+  "bytesDepois": 1477,
+  "sha256": "99cbca41ae98463684a991092b0009f044c3a13e40c173221e194b60f8cc8e15"
+ },
+ "44815065": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2055,
+  "bytesDepois": 2013,
+  "sha256": "4d4bdb859a195e15d99cef34f7971a899fc8d4ea70ffe66300f06515298c9391"
+ },
+ "44921281": {
+  "removidos": {
+   "@data-name": 18
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 6956,
+  "bytesDepois": 6510,
+  "sha256": "97794c6a8daa39eff7b5696c55fb29ee4b6c3fd7654670bd714e3f8965411bd6"
+ },
+ "45246410": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3513,
+  "bytesDepois": 3293,
+  "sha256": "cbaf901ef1feeacf62606761dc2ae4beb5a62a81695f2b3e74e6c9538921add7"
+ },
+ "45548763": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 14899,
+  "bytesDepois": 14587,
+  "sha256": "576f824adb551b4159e05763bd0c2574bd0219137c73f2ce713cb5beb5a5e973"
+ },
+ "46642294": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "47074323": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "47133056": {
+  "removidos": {
+   "@data-name": 2
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 5084,
+  "bytesDepois": 4962,
+  "sha256": "9da2244e34d027caffd4ad29361d4f8f03a9144b160c90711bcee6c24b38ee0e"
+ },
+ "48703388": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1195,
+  "bytesDepois": 1194,
+  "sha256": "b66534a172b9f5c5633f857284763a9f1e76d5d0f291758c26eaada140ba61fb"
+ },
+ "49288113": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1396,
+  "bytesDepois": 1395,
+  "sha256": "121a61aa0d90cfcaf8d4da666e0cfed58a191afd41b7223b198a480bcf97a50b"
+ },
+ "49389307": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "49931906": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 954,
+  "bytesDepois": 953,
+  "sha256": "e2d431eb46d897de69ea9f1eedce2f4f9f575edfa35a35a0f63a90b0b0cbd194"
+ },
+ "50735161": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "51342763": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 646,
+  "bytesDepois": 645,
+  "sha256": "f4907b3a46f25ea0b745be4f917121cab02dc58b3f5c7a1c01d592fe956987f1"
+ },
+ "51414521": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 2741,
+  "bytesDepois": 2693,
+  "sha256": "160013a74485a19a947f01549945cbf3a48256e22c4c04666a5277317e19b381"
+ },
+ "51489318": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "53518684": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 386,
+  "bytesDepois": 376,
+  "sha256": "be7f7ece49da7c0a90bcfcc845e1f80928a8928cfdf3ad592973ca8f8313e01c"
+ },
+ "53575491": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1820,
+  "bytesDepois": 1640,
+  "sha256": "d450608cb2f3d19c8167e9c735d5ab11f5b2faa3f16c86983a0be2391de59225"
+ },
+ "53623781": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "53720128": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2267,
+  "bytesDepois": 1188,
+  "sha256": "fe53582d6f2eb41dfa28296e91a16b3f99e3eecdb0a0653884e5a5c033ded07c"
+ },
+ "53776852": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "53908413": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1311,
+  "bytesDepois": 1232,
+  "sha256": "3fc6833a559ed6a9dce5eebb0c3f9622fc09f963d20c66232ea1e8a4b0796639"
+ },
+ "53935029": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "54037916": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "54190525": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "54401286": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "54403563": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5395,
+  "bytesDepois": 5394,
+  "sha256": "b9c1a6888dbecd5d9075880368bda7177ef8b40bc16f02fe20e352c9b1ba6268"
+ },
+ "58160789": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 11551,
+  "bytesDepois": 11550,
+  "sha256": "004b7dc12a33c9e6e4d4d7508cb90322c7a5fd99df19d245df4d82f6eed435c9"
+ },
+ "59285411": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1425,
+  "bytesDepois": 1424,
+  "sha256": "a1a45aaca3b1e08242ada0a84e77e3b9006d7a3825e2dd523b5c5fed16f821f0"
+ },
+ "59588111": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1146,
+  "bytesDepois": 1145,
+  "sha256": "80d7a47fc4b9bd9fc0c52936573e16dd103742aac54dc568be54b8efefb08e74"
+ },
+ "59869560": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "60701190": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 4196,
+  "bytesDepois": 4195,
+  "sha256": "3bdf20d9cec7ded12e38ba9d9527459353979d495b54a19524efb8676eeb230a"
+ },
+ "60746948": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1632,
+  "bytesDepois": 1551,
+  "sha256": "f911ebb815f296fa7edb285297303d5d124bf84ad06de407f36d95e2da0465bf"
+ },
+ "60779196": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7088,
+  "bytesDepois": 7087,
+  "sha256": "87003468f8d82cc48e90f93ee80d421b650d171ec9e2c0b4dbb6d324577c2bf9"
+ },
+ "60889128": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6964,
+  "bytesDepois": 6963,
+  "sha256": "31b48bb629fe65a2566f9e0fe1f217cbc5f39be012e7d239908f4664d5111711"
+ },
+ "61033106": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7088,
+  "bytesDepois": 7087,
+  "sha256": "87003468f8d82cc48e90f93ee80d421b650d171ec9e2c0b4dbb6d324577c2bf9"
+ },
+ "61186680": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 690,
+  "bytesDepois": 689,
+  "sha256": "a0d0502e3790368f42b8d3e7ba447d4529144354b4c4e3b34f5c4b43341cf877"
+ },
+ "62109566": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "62144175": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 5491,
+  "bytesDepois": 5490,
+  "sha256": "11c5dc2c83efc8ace2249a8f5827f5372f6da7d78b7b1bd368cc927a1c7faac8"
+ },
+ "62232889": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1125,
+  "bytesDepois": 925,
+  "sha256": "36ee64f2c798b53a9f1a7c7302f318e90529d4de51c8bfe9930227b2ebe366f9"
+ },
+ "62285390": {
+  "removidos": {
+   "@data-name": 11
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 4021,
+  "bytesDepois": 3739,
+  "sha256": "dfc956b91c614b533f86de863af9207841fa34d98a01b8bafd1099ad6b7d3d66"
+ },
+ "62673470": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "62931522": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "63917579": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "64237530": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "64276058": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "64480833": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "64739121": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "65229254": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "65239402": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "66259110": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "66262643": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "66398496": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "66402207": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "66463407": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "67096909": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "67915868": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "67960229": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "68512748": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "68900810": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 16318,
+  "bytesDepois": 16317,
+  "sha256": "0083aa4f2dfbc3a2d74aee411f39244009a3c5421417c453cfccc0bf885ab4be"
+ },
+ "68969625": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "69346856": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "70038237": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "70116611": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "70241658": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "70431630": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "70937271": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "71146450": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71154256": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71154876": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71163315": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "71207740": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71230338": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71237184": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71238232": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71243034": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71297899": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71328769": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71336432": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71392047": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71418784": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "71419600": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71432926": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "71441406": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71506513": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71698674": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "71884498": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "72128440": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "72257793": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "73092827": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "73113243": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "73398646": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "73422792": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "73443863": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "73647935": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "73750424": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "74064502": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "74114042": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "74248949": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@nodetypes (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 28
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 32075,
+  "bytesDepois": 28231,
+  "sha256": "aa25b245713b23a980bb9af203f433528f567596a59a74c828158f4f6a2df2bf"
+ },
+ "76059997": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "76461557": {
+  "removidos": {
+   "@alt": 1,
+   "@enable-background": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 13826,
+  "bytesDepois": 13641,
+  "sha256": "f919d3bf15b91e48953c4a2c6c66120b4a9bafe0ec5285e90fddf2f977a91f95"
+ },
+ "77984870": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "78414067": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "78483310": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78626983": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 3416,
+  "bytesDepois": 3334,
+  "sha256": "54e11f8e4887304b84a240d6702f35fcb62be58fd44aaf0bbdf42dea4c4214a1"
+ },
+ "78825023": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78825270": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78834975": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78840071": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78858107": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78862083": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78865995": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "78907607": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "79052122": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "79063574": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "79086997": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "79342069": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "79457883": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "80160260": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "80959612": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "80959638": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81011686": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81014060": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81016131": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81054686": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81099491": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81115149": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81192106": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81206039": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81292278": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81367880": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81466286": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "81607046": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "81706616": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "82065285": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "82133182": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "82527557": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "82639451": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 15248,
+  "bytesDepois": 14859,
+  "sha256": "560b7d056c2de247392441115beb6af84d8b17e87d5308823b92c02532096eda"
+ },
+ "83836114": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "84156470": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "84974278": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "85291086": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "86389236": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "86564051": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "86585049": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "86791837": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "86829827": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "87067757": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87510475": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87733077": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87733770": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87779625": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87780268": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87780284": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87781530": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87784088": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87795639": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87853206": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87900411": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "87900601": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "88038260": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "88099247": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "88471024": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "88530142": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "88894548": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "89049738": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "89126130": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "89280960": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 822,
+  "bytesDepois": 821,
+  "sha256": "d6b88e7a1a72ee7af7fb6eb19b045914c33894ba10679d969b37ea2bbb613f40"
+ },
+ "89468565": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "89990501": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "90400888": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1652,
+  "bytesDepois": 1558,
+  "sha256": "789c945e5788f3229c7c3ed7d05abf42b7d924d3104d91451b33fd776a4513d7"
+ },
+ "90497256": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "90608712": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "90729369": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "91159764": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "91586982": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "92555150": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "92702067": {
+  "removidos": {
+   "@data-name": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 1746,
+  "bytesDepois": 1686,
+  "sha256": "8770233ce57b588bb6bb6028d9817f850ad83c03e1d9cf4a6e79b956064937c1"
+ },
+ "92796564": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "92894922": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 1844,
+  "bytesDepois": 1843,
+  "sha256": "ba587649d2a4dd5b759920670739e3e678608861ec21e90aba3e09f8200dc8a5"
+ },
+ "92934215": {
+  "removidos": {
+   "@data-name": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 1746,
+  "bytesDepois": 1686,
+  "sha256": "8770233ce57b588bb6bb6028d9817f850ad83c03e1d9cf4a6e79b956064937c1"
+ },
+ "94243839": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "94433109": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "95163002": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 6321,
+  "bytesDepois": 6320,
+  "sha256": "a3e87dae64be6e7ef1379ba3013c81f35db746768d350b547c6150650bb170a7"
+ },
+ "95213211": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "95424891": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "95594941": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ },
+ "97259253": {
+  "removidos": {
+   "@docname (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@version (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "<namedview> (http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd)": 1,
+   "@groupmode (http://www.inkscape.org/namespaces/inkscape)": 1,
+   "@label (http://www.inkscape.org/namespaces/inkscape)": 1
+  },
+  "motivoRejeicao": null,
+  "bytesAntes": 2176,
+  "bytesDepois": 1044,
+  "sha256": "2e81947a9ad8bfc0773660b66d61ce989b5852a479bc7a8d08544c0ed926e879"
+ },
+ "97489280": {
+  "removidos": {},
+  "motivoRejeicao": null,
+  "bytesAntes": 7873,
+  "bytesDepois": 7872,
+  "sha256": "e6c9b3d843c22c467a426706a3956a39e250251356e97592122835443a724347"
+ }
+}
